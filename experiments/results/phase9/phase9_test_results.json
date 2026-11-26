@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-11-25 15:36:43 UTC",
+  "phase": "Phase 9 Automated Test Regression & Production Build",
+  "grounding_tag": "AUTOMATED_TEST",
+  "backend_tests": {
+    "framework": "unittest",
+    "test_runner": "python -m unittest discover -s backend/tests -p test_*.py",
+    "total_tests": 83,
+    "passed_tests": 83,
+    "failed_tests": 0,
+    "errors": 0,
+    "duration_seconds": 3.999,
+    "test_suites": [
+      { "suite": "test_api.TestSentinelXAPI", "tests_count": 17, "status": "PASS" },
+      { "suite": "test_canary_tokens.TestCanaryTokens", "tests_count": 5, "status": "PASS" },
+      { "suite": "test_concurrency_stress.TestConcurrencyStress", "tests_count": 4, "status": "PASS" },
+      { "suite": "test_honeypot_collector.TestHoneypotCollector", "tests_count": 5, "status": "PASS" },
+      { "suite": "test_live_honeynet.TestLiveHoneynet", "tests_count": 5, "status": "PASS" },
+      { "suite": "test_ml_model.TestMLThreatDetector", "tests_count": 6, "status": "PASS" },
+      { "suite": "test_rate_limit.TestRateLimiter", "tests_count": 7, "status": "PASS" },
+      { "suite": "test_security.TestSecurityAndAuth", "tests_count": 12, "status": "PASS" },
+      { "suite": "test_security_phase5.TestSecurityPhase5", "tests_count": 4, "status": "PASS" },
+      { "suite": "test_security_phase6.TestSecurityPhase6", "tests_count": 8, "status": "PASS" },
+      { "suite": "test_stix.TestSTIXService", "tests_count": 4, "status": "PASS" },
+      { "suite": "test_tarpit.TestTarpitAndCyberRange", "tests_count": 5, "status": "PASS" },
+      { "suite": "test_websocket.TestWebSocketBroadcasting", "tests_count": 5, "status": "PASS" }
+    ],
+    "status": "PASS"
+  },
+  "frontend_build": {
+    "framework": "React 18 + Vite + TypeScript (tsc)",
+    "command": "npm --prefix frontend run build",
+    "status": "PASS",
+    "duration_seconds": 5.90,
+    "modules_transformed": 2546,
+    "artifacts_generated": [
+      { "file": "dist/index.html", "size_kb": 1.46, "gzip_kb": 0.73 },
+      { "file": "dist/assets/index-CcJw4ZL3.css", "size_kb": 30.74, "gzip_kb": 6.49 },
+      { "file": "dist/assets/rolldown-runtime-XKyaHtl9.js", "size_kb": 0.72, "gzip_kb": 0.42 },
+      { "file": "dist/assets/index-DXhP0LXe.js", "size_kb": 160.42, "gzip_kb": 30.04 },
+      { "file": "dist/assets/vendor-CYTYJfvH.js", "size_kb": 224.54, "gzip_kb": 71.22 },
+      { "file": "dist/assets/charts-DTPP6D6F.js", "size_kb": 434.16, "gzip_kb": 123.26 }
+    ]
+  },
+  "overall_regression_status": "PASS"
+}

@@ -1,0 +1,59 @@
+{
+  "timestamp_utc": "2026-11-25 07:35:00 UTC",
+  "phase": "Phase 9 Linux Environment Qualification",
+  "host_os": {
+    "platform": "Windows 11",
+    "architecture": "AMD64",
+    "python_runtime": "3.13.4",
+    "python_path": "C:\\Users\\Debjit\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "docker_cli_installed": false,
+    "docker_daemon_running": false,
+    "firewall_profiles": {
+      "domain_enabled": true,
+      "private_enabled": true,
+      "public_enabled": true
+    }
+  },
+  "wsl2_environment": {
+    "available": true,
+    "default_distribution": "kali-linux",
+    "wsl_version": 2,
+    "kernel_version": "6.6.87.1-microsoft-standard-WSL2",
+    "kernel_arch": "x86_64",
+    "systemd_running": true,
+    "python_runtime": "3.13.2",
+    "python_path": "/usr/bin/python3",
+    "docker_engine_installed": false,
+    "memory_mb": {
+      "total": 15876,
+      "used": 493,
+      "free": 15332
+    },
+    "disk_gb": {
+      "total": 1007,
+      "used": 0.85,
+      "available": 955
+    },
+    "project_mount_path": "/mnt/c/Users/Debjit/Desktop/sanya project"
+  },
+  "network_state": {
+    "local_target_ports": {
+      "2222": "FREE",
+      "8088": "FREE",
+      "2121": "FREE",
+      "8000": "FREE",
+      "5173": "FREE"
+    },
+    "wsl_eth0_ip": "172.23.173.13/20",
+    "wsl_loopback_ip": "127.0.0.1/8"
+  },
+  "deployment_qualification": {
+    "containerized_docker_honeynet": "NOT TESTABLE ON CURRENT HOST (WINDOWS HOST AND WSL2 WITHOUT DOCKER ENGINE)",
+    "user_space_linux_socket_sensors": "VERIFIED & TESTABLE ON KALI LINUX WSL2 (KERNEL 6.6.87.1)",
+    "user_space_windows_socket_sensors": "VERIFIED & TESTABLE ON WINDOWS 11 HOST",
+    "missing_dependencies": [
+      "Docker Desktop for Windows or Docker Engine / containerd daemon inside Linux host"
+    ],
+    "grounding_status": "NOT_TESTABLE (FOR CONTAINER DAEMONS) / REAL_LOCAL_NETWORK_EXECUTION (FOR NATIVE USER-SPACE LINUX SOCKET SENSORS)"
+  }
+}

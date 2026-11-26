@@ -1,0 +1,26 @@
+{
+  "schema_version": "3.0.0",
+  "audited_at": "2026-11-25T18:35:30.686889+00:00",
+  "host_environment": {
+    "os_name": "Windows",
+    "os_version": "10.0.26300",
+    "os_release": "11",
+    "architecture": "AMD64",
+    "python_version": "3.13.4",
+    "docker_cli_present": false,
+    "docker_daemon_active": false,
+    "wsl_status": "RESTRICTED / E_ACCESSDENIED IN SANDBOX"
+  },
+  "deployment_status": "NOT_TESTABLE_ON_CURRENT_HOST",
+  "component_differentiation": {
+    "genuine_honeynet_containers": "NOT_TESTABLE (Docker Engine absent on Windows development host)",
+    "userspace_socket_sensors": "VERIFIED_OPERATIONAL (Custom Python socket listeners on 2222, 8088, 2121)",
+    "manifest_readiness": "STATICALLY_VERIFIED (deploy/docker-compose.honeynet.yml)"
+  },
+  "static_manifest_security": {
+    "has_cap_drop_all": false,
+    "has_no_new_privileges": true,
+    "has_read_only_rootfs": false,
+    "has_isolated_network": true
+  }
+}

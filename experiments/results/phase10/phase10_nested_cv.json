@@ -1,0 +1,78 @@
+{
+  "nested_cv_folds": [
+    {
+      "outer_fold": 1,
+      "optimal_threshold_selected": 0.1,
+      "inner_cv_mean_f1": 82.2,
+      "outer_test_f1": 40.91,
+      "outer_test_recall": 100.0,
+      "outer_test_precision": 25.71
+    },
+    {
+      "outer_fold": 2,
+      "optimal_threshold_selected": 0.1,
+      "inner_cv_mean_f1": 61.8,
+      "outer_test_f1": 100.0,
+      "outer_test_recall": 100.0,
+      "outer_test_precision": 100.0
+    },
+    {
+      "outer_fold": 3,
+      "optimal_threshold_selected": 0.1,
+      "inner_cv_mean_f1": 67.86,
+      "outer_test_f1": 85.71,
+      "outer_test_recall": 100.0,
+      "outer_test_precision": 75.0
+    },
+    {
+      "outer_fold": 4,
+      "optimal_threshold_selected": 0.1,
+      "inner_cv_mean_f1": 74.84,
+      "outer_test_f1": 57.14,
+      "outer_test_recall": 100.0,
+      "outer_test_precision": 40.0
+    },
+    {
+      "outer_fold": 5,
+      "optimal_threshold_selected": 0.4,
+      "inner_cv_mean_f1": 75.24,
+      "outer_test_f1": 40.0,
+      "outer_test_recall": 28.57,
+      "outer_test_precision": 66.67
+    }
+  ],
+  "ood_evaluation": {
+    "threshold_0.25": {
+      "threshold": 0.25,
+      "macro_f1": 66.91,
+      "malicious_recall": 94.37,
+      "malicious_precision": 69.07,
+      "zero_shot_sqli_caught": "12/13",
+      "zero_shot_sqli_recall_pct": 92.31,
+      "false_positive_count": 30
+    },
+    "threshold_0.45": {
+      "threshold": 0.45,
+      "macro_f1": 81.79,
+      "malicious_recall": 73.24,
+      "malicious_precision": 94.55,
+      "zero_shot_sqli_caught": "10/13",
+      "zero_shot_sqli_recall_pct": 76.92,
+      "false_positive_count": 3
+    },
+    "threshold_0.5": {
+      "threshold": 0.5,
+      "macro_f1": 79.34,
+      "malicious_recall": 67.61,
+      "malicious_precision": 96.0,
+      "zero_shot_sqli_caught": "9/13",
+      "zero_shot_sqli_recall_pct": 69.23,
+      "false_positive_count": 2
+    }
+  },
+  "sample_counts": {
+    "core_samples": 103,
+    "ood_samples": 121,
+    "zero_shot_sqli_samples": 13
+  }
+}

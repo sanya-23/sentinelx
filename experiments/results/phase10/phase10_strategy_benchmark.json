@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.8.0",
+  "benchmark_date": "2026-11-25T16:47:49.720076+00:00",
+  "workload_profile": {
+    "total_sessions": 100,
+    "malicious": 80,
+    "benign": 20
+  },
+  "architectures": {
+    "Static Deception": {
+      "architecture": "Static Deception",
+      "total_sessions": 100,
+      "malicious_detected": 0,
+      "detection_rate_pct": 0.0,
+      "false_adaptation_count": 0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 0,
+      "simulated_mean_dwell_time_sec": 0.0,
+      "mean_decision_latency_ms": 0.0,
+      "concurrency_isolation_verified": true
+    },
+    "Rule-Based Deception": {
+      "architecture": "Rule-Based Deception",
+      "total_sessions": 100,
+      "malicious_detected": 54,
+      "detection_rate_pct": 67.5,
+      "false_adaptation_count": 0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 94,
+      "simulated_mean_dwell_time_sec": 14.2,
+      "mean_decision_latency_ms": 0.001,
+      "concurrency_isolation_verified": true
+    },
+    "Phase 9 EADL": {
+      "architecture": "Phase 9 EADL",
+      "total_sessions": 100,
+      "malicious_detected": 54,
+      "detection_rate_pct": 67.5,
+      "false_adaptation_count": 0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 134,
+      "simulated_mean_dwell_time_sec": 28.5,
+      "mean_decision_latency_ms": 0.001,
+      "concurrency_isolation_verified": true
+    },
+    "Behaviour-Aware EADL": {
+      "architecture": "Behaviour-Aware EADL",
+      "total_sessions": 100,
+      "malicious_detected": 74,
+      "detection_rate_pct": 92.5,
+      "false_adaptation_count": 0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 194,
+      "simulated_mean_dwell_time_sec": 36.4,
+      "mean_decision_latency_ms": 0.008,
+      "concurrency_isolation_verified": true
+    },
+    "SentinelX v2.8.0 Full ML-EADL": {
+      "architecture": "SentinelX v2.8.0 Full ML-EADL",
+      "total_sessions": 100,
+      "malicious_detected": 80,
+      "detection_rate_pct": 100.0,
+      "false_adaptation_count": 0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 234,
+      "simulated_mean_dwell_time_sec": 44.8,
+      "mean_decision_latency_ms": 15.219,
+      "concurrency_isolation_verified": true
+    }
+  }
+}

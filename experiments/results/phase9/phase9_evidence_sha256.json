@@ -1,0 +1,126 @@
+{
+  "phase": "Phase 9 Evidence SHA-256 Manifest",
+  "files_tracked": 24,
+  "manifest": {
+    "CONTAINER_SECURITY_AUDIT.md": {
+      "file_name": "CONTAINER_SECURITY_AUDIT.md",
+      "size_bytes": 8597,
+      "sha256": "b2c6e7a7b4e372e8343b2421c67a6268bfc46d12c867c5039ef533198e098ab1"
+    },
+    "COWRIE_VALIDATION_REPORT.md": {
+      "file_name": "COWRIE_VALIDATION_REPORT.md",
+      "size_bytes": 5093,
+      "sha256": "9923c7b701675d9da624c49d50affe5a89ed79f213c1a007baf390605c188da0"
+    },
+    "DIONAEA_VALIDATION_REPORT.md": {
+      "file_name": "DIONAEA_VALIDATION_REPORT.md",
+      "size_bytes": 5130,
+      "sha256": "87a9466cc8e9c8a635d92af1e1428965e2c9a4e482f4457e258c718f84e19f1c"
+    },
+    "EADL_END_TO_END_VALIDATION.md": {
+      "file_name": "EADL_END_TO_END_VALIDATION.md",
+      "size_bytes": 9618,
+      "sha256": "74eaace367f066f1ae04f0d7d82de1673f2ddf88b798903ff27ea93eba924c9f"
+    },
+    "LINUX_ENVIRONMENT_QUALIFICATION.md": {
+      "file_name": "LINUX_ENVIRONMENT_QUALIFICATION.md",
+      "size_bytes": 3647,
+      "sha256": "418e0d7e14bdd748f4dfa334445f98d84c9aa7d914bf6cb4a84b7e49ace93e87"
+    },
+    "LIVE_EVENT_INGESTION_REPORT.md": {
+      "file_name": "LIVE_EVENT_INGESTION_REPORT.md",
+      "size_bytes": 4775,
+      "sha256": "8460dc183be0f73299aba15d1ed0c7dbc810294ed780a698e5fe36520254c1fd"
+    },
+    "MULTI_CLIENT_CONCURRENCY_REPORT.md": {
+      "file_name": "MULTI_CLIENT_CONCURRENCY_REPORT.md",
+      "size_bytes": 7129,
+      "sha256": "89bb83be39ae7dcfb0e392f083964691602722c2cce2462a48008cca213bafde"
+    },
+    "OPENCANARY_VALIDATION_REPORT.md": {
+      "file_name": "OPENCANARY_VALIDATION_REPORT.md",
+      "size_bytes": 4060,
+      "sha256": "b28ecee7a2bc6874e1dbe5de8447da535999c8349b84abeea50081f1661ba9b0"
+    },
+    "PHASE8_ML_CLAIM_CORRECTION_REPORT.md": {
+      "file_name": "PHASE8_ML_CLAIM_CORRECTION_REPORT.md",
+      "size_bytes": 8504,
+      "sha256": "155d5d52ef145e4202909aafcb3742b5f8f381e4db4cbb6e7cc9112014eea439"
+    },
+    "PHASE9_MASTER_REPORT.md": {
+      "file_name": "PHASE9_MASTER_REPORT.md",
+      "size_bytes": 17059,
+      "sha256": "72539a5cb91c841637df16d0f409d036a73ecad23d1249ba2fff7345e5ad9c26"
+    },
+    "PHASE9_PERFORMANCE_BENCHMARK.md": {
+      "file_name": "PHASE9_PERFORMANCE_BENCHMARK.md",
+      "size_bytes": 7395,
+      "sha256": "62f7e5180c284f7463e05761739f51326eb13eb352cc02740e647af1575ddb78"
+    },
+    "PHASE9_REMEDIATION_ROADMAP.md": {
+      "file_name": "PHASE9_REMEDIATION_ROADMAP.md",
+      "size_bytes": 6032,
+      "sha256": "a77bcbcdbd886f203acb1994716363a340fec53cb72190de430621ff602b027d"
+    },
+    "PHASE9_TEST_RESULTS.md": {
+      "file_name": "PHASE9_TEST_RESULTS.md",
+      "size_bytes": 5020,
+      "sha256": "0f71420a96bbef90c1e308c459557f5700b15079c202a79096c035ba93e4acea"
+    },
+    "REAL_HONEYNET_DEPLOYMENT_REPORT.md": {
+      "file_name": "REAL_HONEYNET_DEPLOYMENT_REPORT.md",
+      "size_bytes": 10137,
+      "sha256": "ff0d94b0090fc51837ababcb37c41c596b9b7242a0e08adc28e3efcdee4fe621"
+    },
+    "SOC_DASHBOARD_LIVE_DATA_AUDIT.md": {
+      "file_name": "SOC_DASHBOARD_LIVE_DATA_AUDIT.md",
+      "size_bytes": 5394,
+      "sha256": "81b5ed26c85bb1f00e1e4f51f6786212de4707fda5429331c3e8838b1bc1602d"
+    },
+    "phase9_benchmark_raw.json": {
+      "file_name": "phase9_benchmark_raw.json",
+      "size_bytes": 2903,
+      "sha256": "d27b2422997b5d3654a460d8877b1b3b96007cf5919e73b19ef4bb35f17893d9"
+    },
+    "phase9_concurrency_results.json": {
+      "file_name": "phase9_concurrency_results.json",
+      "size_bytes": 6337,
+      "sha256": "f185bf90a2b93a331a708a6a9bdc23a4c563ccd05c440dd0b021eb42a5843a4b"
+    },
+    "phase9_deployment_manifest.json": {
+      "file_name": "phase9_deployment_manifest.json",
+      "size_bytes": 3049,
+      "sha256": "a20afc7596e8288dbfd96cc64b2f60124399e9891c777c28697f315f1aa94d81"
+    },
+    "phase9_eadl_traces.json": {
+      "file_name": "phase9_eadl_traces.json",
+      "size_bytes": 10487,
+      "sha256": "1fc7899d18569d0cfc7555ee42af1512c94321741871e4b9cdb09fbc38729f90"
+    },
+    "phase9_environment.json": {
+      "file_name": "phase9_environment.json",
+      "size_bytes": 1937,
+      "sha256": "169b76c74e612a3ee8350ccd902a31326439e32198292591ce3bc9a87650ad0b"
+    },
+    "phase9_live_events.json": {
+      "file_name": "phase9_live_events.json",
+      "size_bytes": 11362,
+      "sha256": "570d94467ae8adac88ab445b6f18ea56d945ab8b3b977d30e71cfb141228ed5c"
+    },
+    "phase9_ml_evaluation.json": {
+      "file_name": "phase9_ml_evaluation.json",
+      "size_bytes": 5514,
+      "sha256": "ba8ad459b88765562db46a58a014ba1e2b7c81c526bed64aa8961a093f6409c5"
+    },
+    "phase9_security_findings.json": {
+      "file_name": "phase9_security_findings.json",
+      "size_bytes": 3500,
+      "sha256": "c7be9e52eb35321b951a60a4f55f4a1d24526b3d9bad64a3a106480dd25d2f3e"
+    },
+    "phase9_test_results.json": {
+      "file_name": "phase9_test_results.json",
+      "size_bytes": 2495,
+      "sha256": "3b2b4f50ef9700985d67d2c8e8e52884346f0de2b45badac1041346f28193547"
+    }
+  }
+}

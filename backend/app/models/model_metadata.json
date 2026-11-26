@@ -1,0 +1,58 @@
+{
+  "model_name": "SentinelX Random Forest Threat Classifier",
+  "model_version": "2.4.0-ML",
+  "pipeline_architecture": "TF-IDF (Char n-grams 2-4) + Random Forest (100 Trees, max_depth=16)",
+  "trained_at": "2026-11-20 11:06:59 UTC",
+  "dataset": {
+    "total_samples": 424,
+    "train_samples": 296,
+    "val_samples": 64,
+    "test_samples": 64,
+    "provenance": "Curated SentinelX Adversary Payload Corpus (CVE-2021-44228, Shell Droppers, Hydra, SQLi) & Benign Telemetry"
+  },
+  "test_metrics": {
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1_score": 100.0,
+    "roc_auc": 1.0,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": {
+      "tp": 37,
+      "fp": 0,
+      "tn": 27,
+      "fn": 0
+    }
+  },
+  "heuristic_comparison": {
+    "heuristic_precision": 90.91,
+    "heuristic_recall": 27.03,
+    "heuristic_f1": 41.67,
+    "ml_f1_lift_percent": 58.33
+  },
+  "top_features": [
+    {
+      "feature": "Sub-Token 'ri'",
+      "importance": 0.0279
+    },
+    {
+      "feature": "Sub-Token 'ent'",
+      "importance": 0.0194
+    },
+    {
+      "feature": "Sub-Token '/us'",
+      "importance": 0.0169
+    },
+    {
+      "feature": "Sub-Token 'sr/b'",
+      "importance": 0.0167
+    },
+    {
+      "feature": "Sub-Token 'ng'",
+      "importance": 0.0154
+    },
+    {
+      "feature": "Sub-Token '.1'",
+      "importance": 0.0138
+    }
+  ]
+}

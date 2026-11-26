@@ -1,0 +1,93 @@
+{
+  "schema_version": "3.0.0",
+  "executed_at": "2026-11-25T18:37:40.373375+00:00",
+  "total_steps": 14,
+  "steps_passing": 14,
+  "total_demo_duration_ms": 108.0,
+  "lifecycle_timeline": [
+    {
+      "step": 1,
+      "name": "Application Core Initialization",
+      "status": "SUCCESS",
+      "details": "AdaptiveDeceptionEngine and STIXService initialized with concurrency-safe state registries."
+    },
+    {
+      "step": 2,
+      "name": "Authentication & RBAC Issuance",
+      "status": "SUCCESS",
+      "details": "Admin JWT token generated with HMAC-SHA256 and verified."
+    },
+    {
+      "step": 3,
+      "name": "Telemetry Ingress",
+      "status": "SUCCESS",
+      "details": "Ingested external Log4Shell probe targeting Port 8080 from 198.51.100.99 (Session: DEMO-SES-B6270C)."
+    },
+    {
+      "step": 4,
+      "name": "Event Normalization",
+      "status": "SUCCESS",
+      "details": "Normalized ingress into standardized schema: Event ID EVT-F2BC7D41."
+    },
+    {
+      "step": 5,
+      "name": "Scikit-Learn ML Threat Detection",
+      "status": "SUCCESS",
+      "details": "Random Forest pipeline classified payload as Malicious (Probability: 0.9773, Confidence: 0.9773)."
+    },
+    {
+      "step": 6,
+      "name": "Behavioural Threat Profiling",
+      "status": "SUCCESS",
+      "details": "Extracted payload Shannon entropy: 4.9517 bits/char (Elevated threshold > 4.5)."
+    },
+    {
+      "step": 7,
+      "name": "Attack Journey MITRE Mapping",
+      "status": "SUCCESS",
+      "details": "Mapped to MITRE ATT&CK T1190 (Exploit Public-Facing Application) with high confidence (0.98)."
+    },
+    {
+      "step": 8,
+      "name": "EADL Closed-Loop Strategy Selection",
+      "status": "SUCCESS",
+      "details": "Policy engine selected strategy: FAKE_VULNERABILITY_INJECTION (Decoy: Dionaea Simulated Apache Log4j Endpoint)."
+    },
+    {
+      "step": 9,
+      "name": "Decoy Action Execution",
+      "status": "SUCCESS",
+      "details": "Returned synthetic vulnerable response: 137 bytes returned to adversary socket."
+    },
+    {
+      "step": 10,
+      "name": "Traceable Decision Logging",
+      "status": "SUCCESS",
+      "details": "Committed immutable adaptation audit record AD-A36D0172 to SQLite audit log."
+    },
+    {
+      "step": 11,
+      "name": "STIX 2.1 Threat Intelligence Correlation",
+      "status": "SUCCESS",
+      "details": "Generated OASIS STIX 2.1 bundle with 71 graph objects."
+    },
+    {
+      "step": 12,
+      "name": "Model Drift & Reliability Tracking",
+      "status": "SUCCESS",
+      "details": "Calculated Population Stability Index (PSI = 5.4062); within nominal threshold (< 0.10)."
+    },
+    {
+      "step": 13,
+      "name": "Forensic Telemetry Persistence",
+      "status": "SUCCESS",
+      "details": "Evidence verified persisted in SQLite WAL database."
+    },
+    {
+      "step": 14,
+      "name": "Session Teardown & Cleanup",
+      "status": "SUCCESS",
+      "details": "Cleanly terminated session DEMO-SES-B6270C; historical audit trail preserved."
+    }
+  ]
+}

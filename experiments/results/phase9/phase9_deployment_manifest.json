@@ -1,0 +1,87 @@
+{
+  "timestamp_utc": "2026-11-25 07:36:00 UTC",
+  "phase": "Phase 9 Deployment Manifest Qualification",
+  "grounding_tag": "STATIC_CODE_ANALYSIS",
+  "compose_manifest": {
+    "file": "deploy/docker-compose.honeynet.yml",
+    "version": "3.8",
+    "services": {
+      "cowrie-honeypot": {
+        "image": "cowrie/cowrie:latest",
+        "container_name": "sentinelx-cowrie-ssh",
+        "ports": ["127.0.0.1:2222:2222", "127.0.0.1:2223:2223"],
+        "networks": ["honeynet-isolated-dmz"],
+        "security_profile": {
+          "user": "1000:1000",
+          "read_only_rootfs": true,
+          "cap_drop": ["ALL"],
+          "security_opt": ["no-new-privileges:true"],
+          "pids_limit": 100,
+          "mem_limit": "512M",
+          "cpus": "0.5"
+        },
+        "volumes": {
+          "log_output": "/var/log/sentinelx/cowrie.json (rw, isolated)",
+          "tmpfs": ["/tmp:rw,noexec,nosuid,size=64m", "/var/run:rw,noexec,nosuid,size=16m"]
+        }
+      },
+      "dionaea-honeypot": {
+        "image": "dinotools/dionaea:latest",
+        "container_name": "sentinelx-dionaea-malware",
+        "ports": ["127.0.0.1:8080:80", "127.0.0.1:8445:445", "127.0.0.1:2121:21"],
+        "networks": ["honeynet-isolated-dmz"],
+        "security_profile": {
+          "user": "1000:1000",
+          "cap_drop": ["ALL"],
+          "security_opt": ["no-new-privileges:true"],
+          "pids_limit": 150,
+          "mem_limit": "512M",
+          "cpus": "0.5"
+        },
+        "volumes": {
+          "quarantine_storage": "/opt/dionaea/var/dionaea/binaries (rw, isolated quarantine)",
+          "log_output": "/var/log/sentinelx/dionaea.json"
+        }
+      },
+      "opencanary-honeypot": {
+        "image": "thinkst/opencanary:latest",
+        "container_name": "sentinelx-opencanary-decoy",
+        "ports": ["127.0.0.1:8008:80", "127.0.0.1:2122:21"],
+        "networks": ["honeynet-isolated-dmz"],
+        "security_profile": {
+          "user": "1000:1000",
+          "cap_drop": ["ALL"],
+          "security_opt": ["no-new-privileges:true"],
+          "mem_limit": "256M",
+          "cpus": "0.25"
+        }
+      }
+    },
+    "networks": {
+      "honeynet-isolated-dmz": {
+        "driver": "bridge",
+        "internal": true,
+        "ipam": {
+          "subnet": "172.28.0.0/16"
+        }
+      }
+    }
+  },
+  "deployment_scripts": [
+    {
+      "script": "deploy/deploy_honeynet_linux.sh",
+      "purpose": "Automated Linux host provisioning, dedicated user setup, iptables redirection, and compose startup",
+      "status": "VALIDATED VIA STATIC ANALYSIS"
+    },
+    {
+      "script": "deploy/validate_linux_honeynet_readiness.sh",
+      "purpose": "Pre-flight checks for Linux kernel >= 5.4, cgroups v2, compose v2, and privilege isolation",
+      "status": "VALIDATED VIA STATIC ANALYSIS"
+    },
+    {
+      "script": "deploy/verify_linux_honeynet_acceptance.sh",
+      "purpose": "Automated TCP probe injection, log tailing, and JSON output verification on Linux hosts",
+      "status": "VALIDATED VIA STATIC ANALYSIS"
+    }
+  ]
+}

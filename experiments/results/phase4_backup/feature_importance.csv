@@ -1,0 +1,31 @@
+rank,feature,importance
+1,char_tfidf__ d,0.0166
+2,char_tfidf__ent,0.01145
+3,char_tfidf__ti,0.01097
+4,char_tfidf__0.,0.01048
+5,char_tfidf__pas,0.00903
+6,char_tfidf__ -,0.00797
+7,char_tfidf__e ,0.00795
+8,char_tfidf__nt,0.00759
+9,char_tfidf__st:,0.00709
+10,char_tfidf__sta,0.00706
+11,char_tfidf__.1,0.00701
+12,char_tfidf__tc,0.00654
+13,char_tfidf__te,0.00632
+14,word_tfidf__get,0.00617
+15,char_tfidf__se,0.00593
+16,char_tfidf__assw,0.0056
+17,char_tfidf__.0.0,0.00522
+18,word_tfidf__http,0.00514
+19,char_tfidf__es,0.00502
+20,char_tfidf__ta,0.00495
+21,char_tfidf__-2,0.00488
+22,char_tfidf__0.1,0.00473
+23,char_tfidf__pa,0.00466
+24,char_tfidf__t: ,0.00464
+25,char_tfidf__p/,0.00461
+26,char_tfidf__os,0.00459
+27,word_tfidf__http host,0.00448
+28,char_tfidf__sh,0.00428
+29,char_tfidf__pass,0.00428
+30,char_tfidf__th,0.00428

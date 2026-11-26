@@ -1,0 +1,76 @@
+{
+  "schema_version": "2.8.0",
+  "evaluated_at": "2026-11-25T16:51:21.811663+00:00",
+  "drift_evaluation": {
+    "baseline_sample_size": 160,
+    "shifted_sample_size": 160,
+    "population_stability_index_psi": 8.4144,
+    "mean_baseline_threat_probability": 0.5919,
+    "mean_shifted_threat_probability": 0.6725,
+    "drift_status": "CRITICAL_DRIFT_ALERT: Significant population shift detected (PSI >= 0.20). Automated retraining recommendation triggered.",
+    "recommended_retraining_trigger": true,
+    "stix_intel_summary": {
+      "total_indicators_evaluated": 6,
+      "confirmed_malicious": 3,
+      "benign_internal": 1,
+      "suspicious_anomaly": 1,
+      "unknown_no_match": 1
+    }
+  },
+  "threat_correlations": [
+    {
+      "indicator": "198.51.100.45",
+      "type": "ipv4-addr",
+      "context": "APT29 Reconnaissance Probe",
+      "verdict": "CONFIRMED_MALICIOUS",
+      "intelligence_source": "AlienVault OTX",
+      "confidence_score": 95,
+      "stix_object_generated": true
+    },
+    {
+      "indicator": "203.0.113.88",
+      "type": "ipv4-addr",
+      "context": "Mirai SSH Spray",
+      "verdict": "CONFIRMED_MALICIOUS",
+      "intelligence_source": "AbuseIPDB",
+      "confidence_score": 90,
+      "stix_object_generated": true
+    },
+    {
+      "indicator": "192.0.2.77",
+      "type": "ipv4-addr",
+      "context": "Log4Shell Exploitation Probe",
+      "verdict": "CONFIRMED_MALICIOUS",
+      "intelligence_source": "Emerging Threats (ET)",
+      "confidence_score": 88,
+      "stix_object_generated": true
+    },
+    {
+      "indicator": "10.0.0.1",
+      "type": "ipv4-addr",
+      "context": "Kubernetes Ingress Probe",
+      "verdict": "BENIGN_INTERNAL",
+      "intelligence_source": "Internal Asset Inventory",
+      "confidence_score": 100,
+      "stix_object_generated": true
+    },
+    {
+      "indicator": "10.0.4.15",
+      "type": "ipv4-addr",
+      "context": "Internal Multi-Port Scan",
+      "verdict": "SUSPICIOUS_ANOMALY",
+      "intelligence_source": "Internal Asset Inventory",
+      "confidence_score": 60,
+      "stix_object_generated": true
+    },
+    {
+      "indicator": "198.51.100.222",
+      "type": "ipv4-addr",
+      "context": "Unseen Ephemeral Node",
+      "verdict": "UNKNOWN_NO_MATCH",
+      "intelligence_source": "N/A",
+      "confidence_score": 0.0,
+      "stix_object_generated": true
+    }
+  ]
+}

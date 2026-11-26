@@ -1,0 +1,54 @@
+{
+  "timestamp_utc": "2026-11-21 12:18:00 UTC",
+  "analysis": "Empirical Benign Traffic Latency Evaluation (Microsecond Resolution)",
+  "profiles": {
+    "STATIC_HONEYPOT": {
+      "mean_us": 2.5,
+      "p50_us": 1.9,
+      "p95_us": 4.42,
+      "p99_us": 7.25,
+      "mean_ms": 0.0025,
+      "p95_ms": 0.0044
+    },
+    "FIXED_TARPIT": {
+      "mean_us": 3000002.39,
+      "p50_us": 3000002.0,
+      "p95_us": 3000004.4,
+      "p99_us": 3000006.91,
+      "mean_ms": 3000.0024,
+      "p95_ms": 3000.0044
+    },
+    "RULE_BASED_HONEYPOT": {
+      "mean_us": 28265.83,
+      "p50_us": 23074.35,
+      "p95_us": 58018.74,
+      "p99_us": 82337.09,
+      "mean_ms": 28.2658,
+      "p95_ms": 58.0187
+    },
+    "FULL_EADL": {
+      "mean_us": 26320.48,
+      "p50_us": 22627.9,
+      "p95_us": 52250.12,
+      "p99_us": 61663.21,
+      "mean_ms": 26.3205,
+      "p95_ms": 52.2501
+    },
+    "EADL_NO_ML": {
+      "mean_us": 29.09,
+      "p50_us": 22.1,
+      "p95_us": 57.41,
+      "p99_us": 116.46,
+      "mean_ms": 0.0291,
+      "p95_ms": 0.0574
+    },
+    "EADL_NO_BEHAVIOR": {
+      "mean_us": 29114.19,
+      "p50_us": 23743.25,
+      "p95_us": 64147.52,
+      "p99_us": 78740.93,
+      "mean_ms": 29.1142,
+      "p95_ms": 64.1475
+    }
+  }
+}

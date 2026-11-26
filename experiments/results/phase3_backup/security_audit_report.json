@@ -1,0 +1,8 @@
+{
+  "files_scanned": 39,
+  "queries_analyzed": 69,
+  "parameterized_queries": 14,
+  "vulnerabilities_detected": [],
+  "secret_findings": [],
+  "overall_status": "SECURE"
+}

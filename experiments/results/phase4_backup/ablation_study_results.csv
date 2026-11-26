@@ -1,0 +1,7 @@
+variant_description,variant_key,cv_precision_mean,cv_recall_mean,cv_f1_mean,cv_roc_auc,cv_pr_auc,latency_ms_per_sample,ood_precision,ood_recall,ood_f1,ood_roc_auc,ood_pr_auc
+Full Model (Random Forest + Hybrid N-Grams),full_rf,90.63,100.0,95.08,0.9968,0.9979,0.542,91.67,73.33,81.48,0.96,0.9723
+Ablation 1: Char Subwords Only (No Word N-Grams),char_subwords_only_rf,91.01,99.49,95.05,0.9949,0.9966,0.546,91.67,73.33,81.48,0.9533,0.9662
+Ablation 2: Word N-Grams Only (No Subwords),word_ngrams_only_rf,84.01,100.0,91.28,0.9964,0.9972,0.34,78.95,100.0,88.24,0.85,0.899
+Alternative 1: Logistic Regression (Full Representation),full_logistic_regression,95.6,100.0,97.73,1.0,1.0,0.283,92.86,86.67,89.66,0.9733,0.983
+Alternative 2: Multinomial Naive Bayes (Full Representation),full_multinomial_nb,100.0,99.47,99.73,1.0,1.0,0.257,100.0,80.0,88.89,0.96,0.9758
+Baseline: Heuristic Rules Only (Zero ML),heuristic_baseline,90.84,61.66,73.46,0.7645,0.7843,0.08,100.0,33.33,50.0,0.6667,0.7333

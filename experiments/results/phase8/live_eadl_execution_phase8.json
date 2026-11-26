@@ -1,0 +1,58 @@
+{
+  "benchmark_name": "PHASE 8 LIVE EADL EXECUTION VALIDATION",
+  "timestamp": "2026-11-25 06:44:31 UTC",
+  "validation_steps": [
+    {
+      "step_name": "LIVE_TCP_HTTP_EXPLOIT_ENGAGEMENT",
+      "methodology": "REAL_LOCAL_NETWORK_EXECUTION",
+      "socket_target": "127.0.0.1:8088",
+      "physical_connection_established": true,
+      "round_trip_latency_ms": 60.6,
+      "actual_socket_response_snippet": "HTTP/1.1 500 Internal Server Error\r\nDate: Wed, 25 Nov 2026 06:44:31 GMT\r\nServer: Apache/2.4.52 (Ubuntu-Vulnerable-Endpoint)\r\nX-Deception-Persona: fake_vulnerability_injection\r\nContent-Type: text/html;",
+      "response_altered_by_strategy": true,
+      "database_event_persisted": true,
+      "event_session_id": "SES-LIVE-HTTP-808E0E",
+      "ml_threat_flagged": false,
+      "attacker_profile_updated": true,
+      "strategy_assigned": "fake_vulnerability_injection",
+      "decoy_assigned": "Dionaea Simulated Apache Log4j Endpoint",
+      "verdict": "VERIFIED"
+    },
+    {
+      "step_name": "LIVE_TCP_SSH_COMMAND_ENGAGEMENT",
+      "methodology": "REAL_LOCAL_NETWORK_EXECUTION",
+      "socket_target": "127.0.0.1:2222",
+      "physical_connection_established": true,
+      "round_trip_latency_ms": 210.17,
+      "banner_received": "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.4",
+      "actual_socket_response_snippet": "Welcome to Ubuntu 22.04.3 LTS (GNU/Linux 5.15.0-89-generic x86_64)\r\nLast login: Tue Nov 25 04:12:00 from 198.51.100.24\r\nsentinel-sandbox$ ",
+      "response_altered_by_strategy": true,
+      "database_event_persisted": true,
+      "event_session_id": "SES-LIVE-SSH-124FC2",
+      "strategy_assigned": "interactive_sandbox_reroute",
+      "decoy_assigned": "Restricted Pseudo-Shell Container",
+      "verdict": "VERIFIED"
+    },
+    {
+      "step_name": "CANARY_TOKEN_TRIPWIRE_ENGAGEMENT",
+      "methodology": "REAL_LOCAL_NETWORK_EXECUTION",
+      "token_tripped": "Production AWS Root Decoy Key",
+      "severity": "CRITICAL",
+      "risk_score": 95,
+      "confidence": 0.98,
+      "strategy_triggered": "breadcrumb_decoy_drop",
+      "verdict": "VERIFIED"
+    }
+  ],
+  "eight_core_criteria_audit": {
+    "1_physical_socket_receives_connection": "VERIFIED (REAL_LOCAL_NETWORK_EXECUTION: Ports 2222, 8088)",
+    "2_event_parsed_and_persisted": "VERIFIED (SQLite events table commit)",
+    "3_real_session_created": "VERIFIED (Unique SES-LIVE-XXX identifiers tracked)",
+    "4_ml_detector_invoked": "VERIFIED (Scikit-Learn Random Forest evaluated on raw payload)",
+    "5_behavioral_profiling_updates": "VERIFIED (attacker_profiles session count & risk updated)",
+    "6_strategy_selector_decision": "VERIFIED (deception_engine OODA engine allocates strategy)",
+    "7_strategy_changes_socket_response": "VERIFIED (HTTP 500 JNDI error / SSH restricted sandbox prompt returned over physical TCP)",
+    "8_interaction_telemetry_captured": "VERIFIED (deception_history audit rows committed)"
+  },
+  "all_criteria_verified": true
+}

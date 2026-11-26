@@ -1,0 +1,390 @@
+{
+  "schema_version": "2.8.0",
+  "generated_at": "2026-11-25T16:46:56.704492+00:00",
+  "validation_mode": "TRACEABLE_BEHAVIOURAL_PROFILING",
+  "total_sessions_analyzed": 5,
+  "sessions": [
+    {
+      "session_id": "SES-APT29-MOCK",
+      "source_ip": "198.51.100.45",
+      "actor_alias": "Advanced Persistent Threat (Low-and-Slow)",
+      "country": "Russian Federation",
+      "asn": "AS4134 Mock Telecom",
+      "sophistication": "High",
+      "total_events": 5,
+      "timeline_stages": [
+        {
+          "step": 1,
+          "stage_name": "Reconnaissance",
+          "event_type": "web_probe",
+          "mitre_technique": "T1046",
+          "mitre_name": "Network Service Discovery",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.58,
+            "rationale": "Low-volume port probe. Indistinguishable between routine asset discovery scan, Nagios check, and initial adversary reconnaissance."
+          },
+          "ml_threat_probability": 0.0701,
+          "entropy": 4.8767,
+          "resulting_strategy": "transparent_pass"
+        },
+        {
+          "step": 2,
+          "stage_name": "Discovery",
+          "event_type": "recon_env",
+          "mitre_technique": "T1595",
+          "mitre_name": "Active Scanning",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.5,
+            "rationale": "Generic network interaction without verified exploit signature."
+          },
+          "ml_threat_probability": 0.0601,
+          "entropy": 4.8252,
+          "resulting_strategy": "transparent_pass"
+        },
+        {
+          "step": 3,
+          "stage_name": "Initial Access",
+          "event_type": "sql_injection",
+          "mitre_technique": "T1190",
+          "mitre_name": "Exploit Public-Facing Application: SQL Injection",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.95,
+            "rationale": "High-confidence SQL injection syntax matching database enumeration."
+          },
+          "ml_threat_probability": 0.4591,
+          "entropy": 5.2518,
+          "resulting_strategy": "fake_vulnerability_injection"
+        },
+        {
+          "step": 4,
+          "stage_name": "Credential Access",
+          "event_type": "canary_token_abuse",
+          "mitre_technique": "T1078.001",
+          "mitre_name": "Valid Accounts: Default / Decoy Honeytoken Accounts",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.99,
+            "rationale": "Canary credential tripped. 100% deterministic attribution to decoy asset."
+          },
+          "ml_threat_probability": 0.4663,
+          "entropy": 4.7584,
+          "resulting_strategy": "breadcrumb_decoy_drop"
+        },
+        {
+          "step": 5,
+          "stage_name": "Execution & Persistence",
+          "event_type": "command_execution",
+          "mitre_technique": "T1059.004",
+          "mitre_name": "Command and Scripting Interpreter: Unix Shell",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.96,
+            "rationale": "Interactive Unix command execution and egress payload dropper invocation."
+          },
+          "ml_threat_probability": 0.8683,
+          "entropy": 4.5946,
+          "resulting_strategy": "interactive_sandbox_reroute"
+        }
+      ],
+      "aggregate_metrics": {
+        "avg_payload_entropy": 4.8613,
+        "max_payload_entropy": 5.2518,
+        "attack_stages_traversed": [
+          "Credential Access",
+          "Execution & Persistence",
+          "Initial Access",
+          "Reconnaissance",
+          "Discovery"
+        ],
+        "mitre_techniques_observed": [
+          "T1190",
+          "T1059.004",
+          "T1078.001",
+          "T1046",
+          "T1595"
+        ],
+        "canary_breach_detected": true,
+        "final_classification": "MALICIOUS_ADVERSARY"
+      }
+    },
+    {
+      "session_id": "SES-BOTNET-SPRAY",
+      "source_ip": "203.0.113.88",
+      "actor_alias": "Commodity Mirai/SSH Brute Force Botnet",
+      "country": "Vietnam",
+      "asn": "AS7552 Bot ISP",
+      "sophistication": "Low",
+      "total_events": 4,
+      "timeline_stages": [
+        {
+          "step": 1,
+          "stage_name": "Reconnaissance",
+          "event_type": "banner_grab",
+          "mitre_technique": "T1046",
+          "mitre_name": "Network Service Discovery",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.58,
+            "rationale": "Low-volume port probe. Indistinguishable between routine asset discovery scan, Nagios check, and initial adversary reconnaissance."
+          },
+          "ml_threat_probability": 0.1105,
+          "entropy": 4.1879,
+          "resulting_strategy": "transparent_pass"
+        },
+        {
+          "step": 2,
+          "stage_name": "Credential Access",
+          "event_type": "credential_stuffing",
+          "mitre_technique": "T1110.001",
+          "mitre_name": "Brute Force: Password Spraying",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.92,
+            "rationale": "Sustained high-velocity credential authentication loops (>80 req/min)."
+          },
+          "ml_threat_probability": 0.4463,
+          "entropy": 4.2274,
+          "resulting_strategy": "tarpit_delay"
+        },
+        {
+          "step": 3,
+          "stage_name": "Credential Access",
+          "event_type": "credential_stuffing",
+          "mitre_technique": "T1110.001",
+          "mitre_name": "Brute Force: Password Spraying",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.92,
+            "rationale": "Sustained high-velocity credential authentication loops (>80 req/min)."
+          },
+          "ml_threat_probability": 0.4874,
+          "entropy": 4.4796,
+          "resulting_strategy": "tarpit_delay"
+        },
+        {
+          "step": 4,
+          "stage_name": "Credential Access",
+          "event_type": "credential_stuffing",
+          "mitre_technique": "T1110.001",
+          "mitre_name": "Brute Force: Password Spraying",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.92,
+            "rationale": "Sustained high-velocity credential authentication loops (>80 req/min)."
+          },
+          "ml_threat_probability": 0.2893,
+          "entropy": 4.2164,
+          "resulting_strategy": "tarpit_delay"
+        }
+      ],
+      "aggregate_metrics": {
+        "avg_payload_entropy": 4.2778,
+        "max_payload_entropy": 4.4796,
+        "attack_stages_traversed": [
+          "Reconnaissance",
+          "Credential Access"
+        ],
+        "mitre_techniques_observed": [
+          "T1110.001",
+          "T1046"
+        ],
+        "canary_breach_detected": false,
+        "final_classification": "SUSPICIOUS_PROBER"
+      }
+    },
+    {
+      "session_id": "SES-LOG4J-SCANNER",
+      "source_ip": "192.0.2.77",
+      "actor_alias": "Automated Exploit Worm (Log4Shell / Spring4Shell)",
+      "country": "Netherlands",
+      "asn": "AS12876 Hosting Provider",
+      "sophistication": "Medium",
+      "total_events": 2,
+      "timeline_stages": [
+        {
+          "step": 1,
+          "stage_name": "Initial Access",
+          "event_type": "log4j_jndi",
+          "mitre_technique": "T1190",
+          "mitre_name": "Exploit Public-Facing Application",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.98,
+            "rationale": "Unambiguous JNDI injection URI targeting Log4Shell/Log4j vulnerability."
+          },
+          "ml_threat_probability": 0.7469,
+          "entropy": 5.0235,
+          "resulting_strategy": "fake_vulnerability_injection"
+        },
+        {
+          "step": 2,
+          "stage_name": "Initial Access",
+          "event_type": "log4j_jndi",
+          "mitre_technique": "T1190",
+          "mitre_name": "Exploit Public-Facing Application",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.98,
+            "rationale": "Unambiguous JNDI injection URI targeting Log4Shell/Log4j vulnerability."
+          },
+          "ml_threat_probability": 0.8381,
+          "entropy": 5.1113,
+          "resulting_strategy": "fake_vulnerability_injection"
+        }
+      ],
+      "aggregate_metrics": {
+        "avg_payload_entropy": 5.0674,
+        "max_payload_entropy": 5.1113,
+        "attack_stages_traversed": [
+          "Initial Access"
+        ],
+        "mitre_techniques_observed": [
+          "T1190"
+        ],
+        "canary_breach_detected": false,
+        "final_classification": "MALICIOUS_ADVERSARY"
+      }
+    },
+    {
+      "session_id": "SES-BENIGN-HEALTHCHECK",
+      "source_ip": "10.0.0.1",
+      "actor_alias": "Legitimate Cloud Monitoring & Site Reliability Agent",
+      "country": "Internal / RFC1918",
+      "asn": "AS0 Private Enterprise Network",
+      "sophistication": "None (Legitimate)",
+      "total_events": 3,
+      "timeline_stages": [
+        {
+          "step": 1,
+          "stage_name": "Normal Operation",
+          "event_type": "health_check",
+          "mitre_technique": "None",
+          "mitre_name": "Legitimate SRE Health Probing",
+          "uncertainty": {
+            "is_uncertain": false,
+            "confidence": 0.94,
+            "rationale": "Verified Kubernetes kubelet user-agent and standard cluster health endpoint."
+          },
+          "ml_threat_probability": 0.0301,
+          "entropy": 4.8397,
+          "resulting_strategy": "transparent_pass"
+        },
+        {
+          "step": 2,
+          "stage_name": "Normal Operation",
+          "event_type": "tls_connect",
+          "mitre_technique": "T1595",
+          "mitre_name": "Active Scanning",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.5,
+            "rationale": "Generic network interaction without verified exploit signature."
+          },
+          "ml_threat_probability": 0.4041,
+          "entropy": 4.2964,
+          "resulting_strategy": "transparent_pass"
+        },
+        {
+          "step": 3,
+          "stage_name": "Normal Operation",
+          "event_type": "ssh_monitor",
+          "mitre_technique": "T1046",
+          "mitre_name": "Network Service Discovery",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.58,
+            "rationale": "Low-volume port probe. Indistinguishable between routine asset discovery scan, Nagios check, and initial adversary reconnaissance."
+          },
+          "ml_threat_probability": 0.0795,
+          "entropy": 4.599,
+          "resulting_strategy": "transparent_pass"
+        }
+      ],
+      "aggregate_metrics": {
+        "avg_payload_entropy": 4.5784,
+        "max_payload_entropy": 4.8397,
+        "attack_stages_traversed": [
+          "Normal Operation"
+        ],
+        "mitre_techniques_observed": [
+          "None",
+          "T1046",
+          "T1595"
+        ],
+        "canary_breach_detected": false,
+        "final_classification": "SUSPICIOUS_PROBER"
+      }
+    },
+    {
+      "session_id": "SES-INTERNAL-RECON",
+      "source_ip": "10.0.4.15",
+      "actor_alias": "Ambiguous Internal Network Probe (Shadow IT / Vulnerability Scanner)",
+      "country": "Internal / RFC1918",
+      "asn": "AS0 Corporate LAN",
+      "sophistication": "Medium",
+      "total_events": 3,
+      "timeline_stages": [
+        {
+          "step": 1,
+          "stage_name": "Reconnaissance",
+          "event_type": "head_probe",
+          "mitre_technique": "T1046",
+          "mitre_name": "Network Service Discovery",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.58,
+            "rationale": "Low-volume port probe. Indistinguishable between routine asset discovery scan, Nagios check, and initial adversary reconnaissance."
+          },
+          "ml_threat_probability": 0.8838,
+          "entropy": 3.3736,
+          "resulting_strategy": "tarpit_delay"
+        },
+        {
+          "step": 2,
+          "stage_name": "Reconnaissance",
+          "event_type": "smb_probe",
+          "mitre_technique": "T1046",
+          "mitre_name": "Network Service Discovery",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.58,
+            "rationale": "Low-volume port probe. Indistinguishable between routine asset discovery scan, Nagios check, and initial adversary reconnaissance."
+          },
+          "ml_threat_probability": 0.3553,
+          "entropy": 4.0266,
+          "resulting_strategy": "transparent_pass"
+        },
+        {
+          "step": 3,
+          "stage_name": "Reconnaissance",
+          "event_type": "rdp_probe",
+          "mitre_technique": "T1046",
+          "mitre_name": "Network Service Discovery",
+          "uncertainty": {
+            "is_uncertain": true,
+            "confidence": 0.58,
+            "rationale": "Low-volume port probe. Indistinguishable between routine asset discovery scan, Nagios check, and initial adversary reconnaissance."
+          },
+          "ml_threat_probability": 0.5142,
+          "entropy": 3.7672,
+          "resulting_strategy": "tarpit_delay"
+        }
+      ],
+      "aggregate_metrics": {
+        "avg_payload_entropy": 3.7225,
+        "max_payload_entropy": 4.0266,
+        "attack_stages_traversed": [
+          "Reconnaissance"
+        ],
+        "mitre_techniques_observed": [
+          "T1046"
+        ],
+        "canary_breach_detected": false,
+        "final_classification": "MALICIOUS_ADVERSARY"
+      }
+    }
+  ]
+}

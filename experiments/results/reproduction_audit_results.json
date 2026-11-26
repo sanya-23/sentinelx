@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-11-21 05:44:20",
+  "experiments": {
+    "ml_generalization": {
+      "status": "REPRODUCED",
+      "duration_seconds": 5.66,
+      "original_cv_rf_f1": 95.24,
+      "regenerated_cv_rf_f1": 95.24,
+      "delta_cv_f1": 0.0,
+      "original_ood_rf_f1": 81.48,
+      "regenerated_ood_rf_f1": 81.48,
+      "delta_ood_f1": 0.0,
+      "verdict": "EXACT_DETERMINISTIC_MATCH"
+    },
+    "live_attack_capture": {
+      "status": "REPRODUCED",
+      "duration_seconds": 4.85,
+      "total_test_cases": 5,
+      "attacker_risk_score": 100,
+      "attacker_threat_level": "CRITICAL",
+      "verdict": "EXACT_REPRODUCIBILITY"
+    },
+    "adaptive_deception": {
+      "status": "REPRODUCED",
+      "duration_seconds": 4.84,
+      "original_adaptive_dwell_mean": 71.19,
+      "regenerated_adaptive_dwell_mean": 71.19,
+      "original_static_dwell_mean": 12.86,
+      "regenerated_static_dwell_mean": 12.86,
+      "original_expansion_multiplier": 5.54,
+      "regenerated_expansion_multiplier": 5.54,
+      "verdict": "STATISTICALLY_CONSISTENT (Fixed Seed 42)"
+    },
+    "ablation_study": {
+      "status": "REPRODUCED",
+      "duration_seconds": 9.41,
+      "original_full_model_cv_f1": 95.08,
+      "regenerated_full_model_cv_f1": 95.08,
+      "total_variants": 6,
+      "verdict": "EXACT_DETERMINISTIC_MATCH"
+    },
+    "security_audit": {
+      "status": "REPRODUCED",
+      "duration_seconds": 0.16,
+      "original_cwe_89": 0,
+      "regenerated_cwe_89": 0,
+      "files_scanned": 39,
+      "verdict": "ZERO_VULNERABILITIES_CONFIRMED"
+    }
+  }
+}

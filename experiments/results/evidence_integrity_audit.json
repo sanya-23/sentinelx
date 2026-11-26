@@ -1,0 +1,521 @@
+{
+  "timestamp": "2026-11-21 06:21:53",
+  "total_test_vectors": 7,
+  "total_stages_audited": 77,
+  "stages_passed": 77,
+  "integrity_score_percent": 100.0,
+  "verdict": "FULL_CHAIN_VERIFIED",
+  "detailed_results": [
+    {
+      "vector_id": "VEC-01-SSH-AUTH",
+      "name": "SSH Brute-Force Credential Ingress",
+      "protocol": "SSH",
+      "evidence_chain_complete": true,
+      "stages_passed": "11/11",
+      "total_latency_ms": 52.08,
+      "stage_proofs": {
+        "1_traffic_source": {
+          "status": "PASSED",
+          "client_ip": "198.51.100.20",
+          "protocol": "SSH",
+          "timestamp": "2026-11-21T06:21:53.132991+00:00",
+          "payload_length": 58
+        },
+        "2_sensor_ingress": {
+          "status": "PASSED",
+          "sensor_name": "SSH Decoy Sensor (Port 2222)",
+          "listening_port": 2222,
+          "socket_transport": "LOCAL_LOOPBACK_USERSPACE"
+        },
+        "3_collector_ingest": {
+          "status": "PASSED",
+          "collector_event_id": "EVT-HP-5370C9DD",
+          "collection_tier": "LIVE_SENSOR"
+        },
+        "4_normalization": {
+          "status": "PASSED",
+          "session_id": "SES-LIVE-SSH-758605",
+          "event_type": "SSH Client Version Exchange: SSH-2.0-Paramiko_2.11.0\r\nuser=root password=P@ssword2026\r\n",
+          "protocol": "TCP"
+        },
+        "5_db_persistence": {
+          "status": "PASSED",
+          "db_event_id": "EVT-HP-5370C9DD",
+          "db_timestamp": "2026-11-21 06:21:53",
+          "db_severity": "critical",
+          "provenance_tier": "LIVE_SENSOR"
+        },
+        "6_attacker_profiling": {
+          "status": "PASSED",
+          "risk_score": 100,
+          "threat_level": "CRITICAL",
+          "session_count": 3
+        },
+        "7_ml_inference": {
+          "status": "PASSED",
+          "is_threat": true,
+          "confidence": 0.895,
+          "model_architecture": "Scikit-Learn Random Forest Pipeline (Fitted .joblib)"
+        },
+        "8_mitre_mapping": {
+          "status": "PASSED",
+          "mapped_technique": "T1046",
+          "expected_technique": "T1110.001"
+        },
+        "9_adaptive_deception": {
+          "status": "PASSED",
+          "active_strategy": "tarpit_delay",
+          "target_ip": "198.51.100.20"
+        },
+        "10_incident_triage": {
+          "status": "PASSED",
+          "assigned_severity": "critical",
+          "detection_status": "flagged"
+        },
+        "11_ws_broadcast": {
+          "status": "PASSED",
+          "broadcast_payload_id": "EVT-HP-5370C9DD",
+          "subscriber_channel": "/ws/events"
+        }
+      }
+    },
+    {
+      "vector_id": "VEC-02-SSH-CMD",
+      "name": "Interactive Decoy Shell Exploitation",
+      "protocol": "SSH",
+      "evidence_chain_complete": true,
+      "stages_passed": "11/11",
+      "total_latency_ms": 31.54,
+      "stage_proofs": {
+        "1_traffic_source": {
+          "status": "PASSED",
+          "client_ip": "198.51.100.21",
+          "protocol": "SSH",
+          "timestamp": "2026-11-21T06:21:53.185062+00:00",
+          "payload_length": 81
+        },
+        "2_sensor_ingress": {
+          "status": "PASSED",
+          "sensor_name": "SSH Decoy Sensor (Port 2222)",
+          "listening_port": 2222,
+          "socket_transport": "LOCAL_LOOPBACK_USERSPACE"
+        },
+        "3_collector_ingest": {
+          "status": "PASSED",
+          "collector_event_id": "EVT-HP-400EEE97",
+          "collection_tier": "LIVE_SENSOR"
+        },
+        "4_normalization": {
+          "status": "PASSED",
+          "session_id": "SES-LIVE-SSH-7877ED",
+          "event_type": "Decoy Interactive Shell Command Execution",
+          "protocol": "TCP"
+        },
+        "5_db_persistence": {
+          "status": "PASSED",
+          "db_event_id": "EVT-HP-400EEE97",
+          "db_timestamp": "2026-11-21 06:21:53",
+          "db_severity": "high",
+          "provenance_tier": "LIVE_SENSOR"
+        },
+        "6_attacker_profiling": {
+          "status": "PASSED",
+          "risk_score": 100,
+          "threat_level": "CRITICAL",
+          "session_count": 3
+        },
+        "7_ml_inference": {
+          "status": "PASSED",
+          "is_threat": true,
+          "confidence": 0.7859,
+          "model_architecture": "Scikit-Learn Random Forest Pipeline (Fitted .joblib)"
+        },
+        "8_mitre_mapping": {
+          "status": "PASSED",
+          "mapped_technique": "T1059.004",
+          "expected_technique": "T1059.004"
+        },
+        "9_adaptive_deception": {
+          "status": "PASSED",
+          "active_strategy": "tarpit_delay",
+          "target_ip": "198.51.100.21"
+        },
+        "10_incident_triage": {
+          "status": "PASSED",
+          "assigned_severity": "high",
+          "detection_status": "flagged"
+        },
+        "11_ws_broadcast": {
+          "status": "PASSED",
+          "broadcast_payload_id": "EVT-HP-400EEE97",
+          "subscriber_channel": "/ws/events"
+        }
+      }
+    },
+    {
+      "vector_id": "VEC-03-HTTP-RECON",
+      "name": "Cloud / Environment Config File Harvest Probe",
+      "protocol": "HTTP",
+      "evidence_chain_complete": true,
+      "stages_passed": "11/11",
+      "total_latency_ms": 32.59,
+      "stage_proofs": {
+        "1_traffic_source": {
+          "status": "PASSED",
+          "client_ip": "198.51.100.22",
+          "protocol": "HTTP",
+          "timestamp": "2026-11-21T06:21:53.216611+00:00",
+          "payload_length": 85
+        },
+        "2_sensor_ingress": {
+          "status": "PASSED",
+          "sensor_name": "HTTP Decoy Sensor (Port 8088)",
+          "listening_port": 8088,
+          "socket_transport": "LOCAL_LOOPBACK_USERSPACE"
+        },
+        "3_collector_ingest": {
+          "status": "PASSED",
+          "collector_event_id": "EVT-HP-C4C592B8",
+          "collection_tier": "LIVE_SENSOR"
+        },
+        "4_normalization": {
+          "status": "PASSED",
+          "session_id": "SES-LIVE-HTTP-3A52FC",
+          "event_type": "Credential / Config File Harvest Probe on /.env",
+          "protocol": "TCP"
+        },
+        "5_db_persistence": {
+          "status": "PASSED",
+          "db_event_id": "EVT-HP-C4C592B8",
+          "db_timestamp": "2026-11-21 06:21:53",
+          "db_severity": "low",
+          "provenance_tier": "LIVE_SENSOR"
+        },
+        "6_attacker_profiling": {
+          "status": "PASSED",
+          "risk_score": 50,
+          "threat_level": "MEDIUM",
+          "session_count": 3
+        },
+        "7_ml_inference": {
+          "status": "PASSED",
+          "is_threat": false,
+          "confidence": 0.89,
+          "model_architecture": "Scikit-Learn Random Forest Pipeline (Fitted .joblib)"
+        },
+        "8_mitre_mapping": {
+          "status": "PASSED",
+          "mapped_technique": "T1552.001",
+          "expected_technique": "T1552.001"
+        },
+        "9_adaptive_deception": {
+          "status": "PASSED",
+          "active_strategy": "tarpit_delay",
+          "target_ip": "198.51.100.22"
+        },
+        "10_incident_triage": {
+          "status": "PASSED",
+          "assigned_severity": "low",
+          "detection_status": "observed"
+        },
+        "11_ws_broadcast": {
+          "status": "PASSED",
+          "broadcast_payload_id": "EVT-HP-C4C592B8",
+          "subscriber_channel": "/ws/events"
+        }
+      }
+    },
+    {
+      "vector_id": "VEC-04-HTTP-SQLI",
+      "name": "SQL Injection Extraction Probe",
+      "protocol": "HTTP",
+      "evidence_chain_complete": true,
+      "stages_passed": "11/11",
+      "total_latency_ms": 35.68,
+      "stage_proofs": {
+        "1_traffic_source": {
+          "status": "PASSED",
+          "client_ip": "198.51.100.23",
+          "protocol": "HTTP",
+          "timestamp": "2026-11-21T06:21:53.249297+00:00",
+          "payload_length": 110
+        },
+        "2_sensor_ingress": {
+          "status": "PASSED",
+          "sensor_name": "HTTP Decoy Sensor (Port 8088)",
+          "listening_port": 8088,
+          "socket_transport": "LOCAL_LOOPBACK_USERSPACE"
+        },
+        "3_collector_ingest": {
+          "status": "PASSED",
+          "collector_event_id": "EVT-HP-1180FF1C",
+          "collection_tier": "LIVE_SENSOR"
+        },
+        "4_normalization": {
+          "status": "PASSED",
+          "session_id": "SES-LIVE-HTTP-B5740A",
+          "event_type": "HTTP Probe",
+          "protocol": "TCP"
+        },
+        "5_db_persistence": {
+          "status": "PASSED",
+          "db_event_id": "EVT-HP-1180FF1C",
+          "db_timestamp": "2026-11-21 06:21:53",
+          "db_severity": "high",
+          "provenance_tier": "LIVE_SENSOR"
+        },
+        "6_attacker_profiling": {
+          "status": "PASSED",
+          "risk_score": 100,
+          "threat_level": "CRITICAL",
+          "session_count": 3
+        },
+        "7_ml_inference": {
+          "status": "PASSED",
+          "is_threat": true,
+          "confidence": 0.5592,
+          "model_architecture": "Scikit-Learn Random Forest Pipeline (Fitted .joblib)"
+        },
+        "8_mitre_mapping": {
+          "status": "PASSED",
+          "mapped_technique": "T1190",
+          "expected_technique": "T1190"
+        },
+        "9_adaptive_deception": {
+          "status": "PASSED",
+          "active_strategy": "tarpit_delay",
+          "target_ip": "198.51.100.23"
+        },
+        "10_incident_triage": {
+          "status": "PASSED",
+          "assigned_severity": "high",
+          "detection_status": "flagged"
+        },
+        "11_ws_broadcast": {
+          "status": "PASSED",
+          "broadcast_payload_id": "EVT-HP-1180FF1C",
+          "subscriber_channel": "/ws/events"
+        }
+      }
+    },
+    {
+      "vector_id": "VEC-05-FTP-PROBE",
+      "name": "FTP Anonymous Authentication Probe",
+      "protocol": "FTP",
+      "evidence_chain_complete": true,
+      "stages_passed": "11/11",
+      "total_latency_ms": 29.14,
+      "stage_proofs": {
+        "1_traffic_source": {
+          "status": "PASSED",
+          "client_ip": "198.51.100.24",
+          "protocol": "FTP",
+          "timestamp": "2026-11-21T06:21:53.284932+00:00",
+          "payload_length": 41
+        },
+        "2_sensor_ingress": {
+          "status": "PASSED",
+          "sensor_name": "FTP Decoy Sensor (Port 2121)",
+          "listening_port": 2121,
+          "socket_transport": "LOCAL_LOOPBACK_USERSPACE"
+        },
+        "3_collector_ingest": {
+          "status": "PASSED",
+          "collector_event_id": "EVT-HP-71094EF6",
+          "collection_tier": "LIVE_SENSOR"
+        },
+        "4_normalization": {
+          "status": "PASSED",
+          "session_id": "SES-LIVE-FTP-B60DA3",
+          "event_type": "FTP Command Probe: USER anonymous\r\nPASS guest@local.domain\r\n",
+          "protocol": "TCP"
+        },
+        "5_db_persistence": {
+          "status": "PASSED",
+          "db_event_id": "EVT-HP-71094EF6",
+          "db_timestamp": "2026-11-21 06:21:53",
+          "db_severity": "high",
+          "provenance_tier": "LIVE_SENSOR"
+        },
+        "6_attacker_profiling": {
+          "status": "PASSED",
+          "risk_score": 100,
+          "threat_level": "CRITICAL",
+          "session_count": 17
+        },
+        "7_ml_inference": {
+          "status": "PASSED",
+          "is_threat": true,
+          "confidence": 0.5875,
+          "model_architecture": "Scikit-Learn Random Forest Pipeline (Fitted .joblib)"
+        },
+        "8_mitre_mapping": {
+          "status": "PASSED",
+          "mapped_technique": "T1110.001",
+          "expected_technique": "T1110.001"
+        },
+        "9_adaptive_deception": {
+          "status": "PASSED",
+          "active_strategy": "tarpit_delay",
+          "target_ip": "198.51.100.24"
+        },
+        "10_incident_triage": {
+          "status": "PASSED",
+          "assigned_severity": "high",
+          "detection_status": "flagged"
+        },
+        "11_ws_broadcast": {
+          "status": "PASSED",
+          "broadcast_payload_id": "EVT-HP-71094EF6",
+          "subscriber_channel": "/ws/events"
+        }
+      }
+    },
+    {
+      "vector_id": "VEC-06-CANARY-TRIP",
+      "name": "Canary Honeytoken Beacon Interaction",
+      "protocol": "HTTP",
+      "evidence_chain_complete": true,
+      "stages_passed": "11/11",
+      "total_latency_ms": 45.92,
+      "stage_proofs": {
+        "1_traffic_source": {
+          "status": "PASSED",
+          "client_ip": "198.51.100.25",
+          "protocol": "HTTP",
+          "timestamp": "2026-11-21T06:21:53.314086+00:00",
+          "payload_length": 25
+        },
+        "2_sensor_ingress": {
+          "status": "PASSED",
+          "sensor_name": "HTTP Decoy Sensor (Port 8000)",
+          "listening_port": 8000,
+          "socket_transport": "LOCAL_LOOPBACK_USERSPACE"
+        },
+        "3_collector_ingest": {
+          "status": "PASSED",
+          "collector_event_id": "EVT-CANARY-0B04AB",
+          "collection_tier": "LIVE_SENSOR"
+        },
+        "4_normalization": {
+          "status": "PASSED",
+          "session_id": "SES-CANARY-9208",
+          "event_type": "Canary Honeytoken Access (aws_key)",
+          "protocol": "HTTP"
+        },
+        "5_db_persistence": {
+          "status": "PASSED",
+          "db_event_id": "EVT-CANARY-0B04AB",
+          "db_timestamp": "2026-11-21 06:21:53",
+          "db_severity": "critical",
+          "provenance_tier": "LIVE_SENSOR"
+        },
+        "6_attacker_profiling": {
+          "status": "PASSED",
+          "risk_score": 100,
+          "threat_level": "CRITICAL",
+          "session_count": 1
+        },
+        "7_ml_inference": {
+          "status": "PASSED",
+          "is_threat": false,
+          "confidence": 0.5552,
+          "model_architecture": "Scikit-Learn Random Forest Pipeline (Fitted .joblib)"
+        },
+        "8_mitre_mapping": {
+          "status": "PASSED",
+          "mapped_technique": "T1078.001",
+          "expected_technique": "T1078.001"
+        },
+        "9_adaptive_deception": {
+          "status": "PASSED",
+          "active_strategy": "breadcrumb_decoy_drop",
+          "target_ip": "198.51.100.25"
+        },
+        "10_incident_triage": {
+          "status": "PASSED",
+          "assigned_severity": "critical",
+          "detection_status": "flagged"
+        },
+        "11_ws_broadcast": {
+          "status": "PASSED",
+          "broadcast_payload_id": "EVT-CANARY-0B04AB",
+          "subscriber_channel": "/ws/events"
+        }
+      }
+    },
+    {
+      "vector_id": "VEC-07-DROPPER-FETCH",
+      "name": "Adversary Payload Staged Dropper Fetch",
+      "protocol": "SSH",
+      "evidence_chain_complete": true,
+      "stages_passed": "11/11",
+      "total_latency_ms": 58.53,
+      "stage_proofs": {
+        "1_traffic_source": {
+          "status": "PASSED",
+          "client_ip": "198.51.100.26",
+          "protocol": "SSH",
+          "timestamp": "2026-11-21T06:21:53.360006+00:00",
+          "payload_length": 47
+        },
+        "2_sensor_ingress": {
+          "status": "PASSED",
+          "sensor_name": "SSH Decoy Sensor (Port 2222)",
+          "listening_port": 2222,
+          "socket_transport": "LOCAL_LOOPBACK_USERSPACE"
+        },
+        "3_collector_ingest": {
+          "status": "PASSED",
+          "collector_event_id": "EVT-HP-0B2E12CE",
+          "collection_tier": "LIVE_SENSOR"
+        },
+        "4_normalization": {
+          "status": "PASSED",
+          "session_id": "SES-LIVE-SSH-DB1227",
+          "event_type": "Decoy Interactive Shell Command Execution",
+          "protocol": "TCP"
+        },
+        "5_db_persistence": {
+          "status": "PASSED",
+          "db_event_id": "EVT-HP-0B2E12CE",
+          "db_timestamp": "2026-11-21 06:21:53",
+          "db_severity": "critical",
+          "provenance_tier": "LIVE_SENSOR"
+        },
+        "6_attacker_profiling": {
+          "status": "PASSED",
+          "risk_score": 95,
+          "threat_level": "CRITICAL",
+          "session_count": 2
+        },
+        "7_ml_inference": {
+          "status": "PASSED",
+          "is_threat": true,
+          "confidence": 0.9576,
+          "model_architecture": "Scikit-Learn Random Forest Pipeline (Fitted .joblib)"
+        },
+        "8_mitre_mapping": {
+          "status": "PASSED",
+          "mapped_technique": "T1059.004",
+          "expected_technique": "T1105"
+        },
+        "9_adaptive_deception": {
+          "status": "PASSED",
+          "active_strategy": "tarpit_delay",
+          "target_ip": "198.51.100.26"
+        },
+        "10_incident_triage": {
+          "status": "PASSED",
+          "assigned_severity": "critical",
+          "detection_status": "flagged"
+        },
+        "11_ws_broadcast": {
+          "status": "PASSED",
+          "broadcast_payload_id": "EVT-HP-0B2E12CE",
+          "subscriber_channel": "/ws/events"
+        }
+      }
+    }
+  ]
+}

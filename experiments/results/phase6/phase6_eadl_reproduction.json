@@ -1,0 +1,322 @@
+{
+  "timestamp_utc": "2026-11-21 12:18:00 UTC",
+  "phase": "Phase 6 Independent Research Verification",
+  "methodology": "Controlled Randomized Multi-Trial Physical Benchmarking with Sub-Microsecond Profiling",
+  "trials_per_condition": 30,
+  "summary": {
+    "STATIC_HONEYPOT": {
+      "attacker_dwell_sec": {
+        "mean": 6.54,
+        "std": 0.52,
+        "ci_95": [
+          6.35,
+          6.73
+        ],
+        "expansion_ratio": 1.0
+      },
+      "bot_dwell_sec": {
+        "mean": 3.48,
+        "std": 0.32
+      },
+      "apt_dwell_sec": {
+        "mean": 3.06,
+        "std": 0.32
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 6.0,
+        "mean_credentials": 2.0,
+        "mean_commands": 0.0,
+        "mean_canaries": 0.0
+      },
+      "strategy_adaptations_per_trial": 0.0,
+      "detection_latency_us": {
+        "mean": 1.12,
+        "p50": 0.8,
+        "p95": 2.2,
+        "p99": 5.11
+      },
+      "decision_latency_us": {
+        "mean": 1.44,
+        "p50": 1.2,
+        "p95": 2.7,
+        "p99": 4.4
+      },
+      "benign_latency_profile": {
+        "mean_us": 2.5,
+        "p50_us": 1.9,
+        "p95_us": 4.42,
+        "p99_us": 7.25,
+        "mean_ms": 0.0025,
+        "p95_ms": 0.0044
+      },
+      "peak_memory_kb": 9.64
+    },
+    "FIXED_TARPIT": {
+      "attacker_dwell_sec": {
+        "mean": 44.65,
+        "std": 0.21,
+        "ci_95": [
+          44.58,
+          44.73
+        ],
+        "expansion_ratio": 6.83
+      },
+      "bot_dwell_sec": {
+        "mean": 22.54,
+        "std": 0.19
+      },
+      "apt_dwell_sec": {
+        "mean": 22.11,
+        "std": 0.13
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 14.0,
+        "mean_credentials": 6.0,
+        "mean_commands": 0.0,
+        "mean_canaries": 0.0
+      },
+      "strategy_adaptations_per_trial": 0.0,
+      "detection_latency_us": {
+        "mean": 1.07,
+        "p50": 0.9,
+        "p95": 1.9,
+        "p99": 3.5
+      },
+      "decision_latency_us": {
+        "mean": 1.43,
+        "p50": 1.1,
+        "p95": 2.6,
+        "p99": 4.8
+      },
+      "benign_latency_profile": {
+        "mean_us": 3000002.39,
+        "p50_us": 3000002.0,
+        "p95_us": 3000004.4,
+        "p99_us": 3000006.91,
+        "mean_ms": 3000.0024,
+        "p95_ms": 3000.0044
+      },
+      "peak_memory_kb": 9.51
+    },
+    "RULE_BASED_HONEYPOT": {
+      "attacker_dwell_sec": {
+        "mean": 30.27,
+        "std": 1.46,
+        "ci_95": [
+          29.73,
+          30.82
+        ],
+        "expansion_ratio": 4.63
+      },
+      "bot_dwell_sec": {
+        "mean": 19.98,
+        "std": 1.31
+      },
+      "apt_dwell_sec": {
+        "mean": 10.3,
+        "std": 0.75
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 30.0,
+        "mean_credentials": 7.0,
+        "mean_commands": 1.0,
+        "mean_canaries": 0.0
+      },
+      "strategy_adaptations_per_trial": 0.0,
+      "detection_latency_us": {
+        "mean": 27781.16,
+        "p50": 22856.15,
+        "p95": 57556.6,
+        "p99": 79888.7
+      },
+      "decision_latency_us": {
+        "mean": 20.29,
+        "p50": 15.9,
+        "p95": 40.73,
+        "p99": 60.8
+      },
+      "benign_latency_profile": {
+        "mean_us": 28265.83,
+        "p50_us": 23074.35,
+        "p95_us": 58018.74,
+        "p99_us": 82337.09,
+        "mean_ms": 28.2658,
+        "p95_ms": 58.0187
+      },
+      "peak_memory_kb": 234.2
+    },
+    "FULL_EADL": {
+      "attacker_dwell_sec": {
+        "mean": 140.97,
+        "std": 5.64,
+        "ci_95": [
+          138.86,
+          143.07
+        ],
+        "expansion_ratio": 21.55
+      },
+      "bot_dwell_sec": {
+        "mean": 72.46,
+        "std": 3.85
+      },
+      "apt_dwell_sec": {
+        "mean": 68.51,
+        "std": 3.74
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 38.0,
+        "mean_credentials": 3.0,
+        "mean_commands": 4.0,
+        "mean_canaries": 2.0
+      },
+      "strategy_adaptations_per_trial": 11.0,
+      "detection_latency_us": {
+        "mean": 27510.65,
+        "p50": 22895.8,
+        "p95": 55389.04,
+        "p99": 75165.18
+      },
+      "decision_latency_us": {
+        "mean": 15.11,
+        "p50": 12.5,
+        "p95": 30.6,
+        "p99": 48.12
+      },
+      "benign_latency_profile": {
+        "mean_us": 26320.48,
+        "p50_us": 22627.9,
+        "p95_us": 52250.12,
+        "p99_us": 61663.21,
+        "mean_ms": 26.3205,
+        "p95_ms": 52.2501
+      },
+      "peak_memory_kb": 217.45
+    },
+    "EADL_NO_ML": {
+      "attacker_dwell_sec": {
+        "mean": 85.36,
+        "std": 3.39,
+        "ci_95": [
+          84.1,
+          86.63
+        ],
+        "expansion_ratio": 13.05
+      },
+      "bot_dwell_sec": {
+        "mean": 39.59,
+        "std": 2.09
+      },
+      "apt_dwell_sec": {
+        "mean": 45.77,
+        "std": 2.39
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 26.0,
+        "mean_credentials": 7.0,
+        "mean_commands": 2.0,
+        "mean_canaries": 2.0
+      },
+      "strategy_adaptations_per_trial": 5.0,
+      "detection_latency_us": {
+        "mean": 1.13,
+        "p50": 0.9,
+        "p95": 2.0,
+        "p99": 3.8
+      },
+      "decision_latency_us": {
+        "mean": 24.91,
+        "p50": 17.85,
+        "p95": 54.52,
+        "p99": 136.86
+      },
+      "benign_latency_profile": {
+        "mean_us": 29.09,
+        "p50_us": 22.1,
+        "p95_us": 57.41,
+        "p99_us": 116.46,
+        "mean_ms": 0.0291,
+        "p95_ms": 0.0574
+      },
+      "peak_memory_kb": 9.78
+    },
+    "EADL_NO_BEHAVIOR": {
+      "attacker_dwell_sec": {
+        "mean": 66.63,
+        "std": 2.78,
+        "ci_95": [
+          65.59,
+          67.67
+        ],
+        "expansion_ratio": 10.19
+      },
+      "bot_dwell_sec": {
+        "mean": 44.52,
+        "std": 2.35
+      },
+      "apt_dwell_sec": {
+        "mean": 22.11,
+        "std": 1.32
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 34.0,
+        "mean_credentials": 6.0,
+        "mean_commands": 2.0,
+        "mean_canaries": 0.0
+      },
+      "strategy_adaptations_per_trial": 12.0,
+      "detection_latency_us": {
+        "mean": 29746.92,
+        "p50": 23304.3,
+        "p95": 68190.47,
+        "p99": 85840.8
+      },
+      "decision_latency_us": {
+        "mean": 9.08,
+        "p50": 6.7,
+        "p95": 18.3,
+        "p99": 28.8
+      },
+      "benign_latency_profile": {
+        "mean_us": 29114.19,
+        "p50_us": 23743.25,
+        "p95_us": 64147.52,
+        "p99_us": 78740.93,
+        "mean_ms": 29.1142,
+        "p95_ms": 64.1475
+      },
+      "peak_memory_kb": 222.02
+    }
+  },
+  "statistical_hypothesis_tests": {
+    "FULL_EADL_vs_STATIC_HONEYPOT": {
+      "mean_difference_sec": 134.43,
+      "t_statistic": 137.65,
+      "cohens_d": 33.59,
+      "significant_at_alpha_0_001": true
+    },
+    "FULL_EADL_vs_FIXED_TARPIT": {
+      "mean_difference_sec": 96.31,
+      "t_statistic": 96.41,
+      "cohens_d": 24.15,
+      "significant_at_alpha_0_001": true
+    },
+    "FULL_EADL_vs_RULE_BASED_HONEYPOT": {
+      "mean_difference_sec": 110.69,
+      "t_statistic": 136.7,
+      "cohens_d": 26.89,
+      "significant_at_alpha_0_001": true
+    },
+    "FULL_EADL_vs_EADL_NO_ML": {
+      "mean_difference_sec": 55.6,
+      "t_statistic": 124.3,
+      "cohens_d": 11.96,
+      "significant_at_alpha_0_001": true
+    },
+    "FULL_EADL_vs_EADL_NO_BEHAVIOR": {
+      "mean_difference_sec": 74.34,
+      "t_statistic": 129.91,
+      "cohens_d": 16.73,
+      "significant_at_alpha_0_001": true
+    }
+  }
+}

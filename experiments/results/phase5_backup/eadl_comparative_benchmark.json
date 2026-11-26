@@ -1,0 +1,217 @@
+{
+  "timestamp": "2026-11-21 09:02:36 UTC",
+  "description": "Evidence-Driven Adaptive Deception Loop (EADL) vs Static Honeypot, Fixed Tarpit, Rule-Based Honeypot, and Ablations",
+  "monte_carlo_runs": 20,
+  "traffic_profiles": [
+    "ATTACKER-BOT-01",
+    "ATTACKER-APT-02",
+    "BENIGN-CLIENT-01",
+    "BENIGN-MONITOR-02"
+  ],
+  "summary_metrics": {
+    "STATIC_HONEYPOT": {
+      "attacker_dwell_sec": {
+        "mean": 6.55,
+        "std": 0.5,
+        "ci_95": [
+          5.76,
+          7.3
+        ]
+      },
+      "bot_dwell_sec": {
+        "mean": 3.5,
+        "std": 0.37
+      },
+      "apt_dwell_sec": {
+        "mean": 3.05,
+        "std": 0.29
+      },
+      "benign_latency_penalty_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 6.0,
+        "mean_credentials_captured": 2.0,
+        "mean_commands_logged": 0.0,
+        "mean_canaries_tracked": 0.0
+      },
+      "cpu_overhead_us_per_req": {
+        "mean": 24.83,
+        "std": 0.86
+      },
+      "dwell_expansion_ratio": 1.0,
+      "intel_yield_expansion_ratio": 1.0
+    },
+    "FIXED_TARPIT": {
+      "attacker_dwell_sec": {
+        "mean": 39.89,
+        "std": 0.35,
+        "ci_95": [
+          39.41,
+          40.68
+        ]
+      },
+      "bot_dwell_sec": {
+        "mean": 20.11,
+        "std": 0.24
+      },
+      "apt_dwell_sec": {
+        "mean": 19.78,
+        "std": 0.2
+      },
+      "benign_latency_penalty_ms": {
+        "mean": 30000.0,
+        "std": 0.0
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 20.0,
+        "mean_credentials_captured": 7.0,
+        "mean_commands_logged": 0.0,
+        "mean_canaries_tracked": 0.0
+      },
+      "cpu_overhead_us_per_req": {
+        "mean": 144.79,
+        "std": 1.03
+      },
+      "dwell_expansion_ratio": 6.09,
+      "intel_yield_expansion_ratio": 3.33
+    },
+    "RULE_BASED_HONEYPOT": {
+      "attacker_dwell_sec": {
+        "mean": 34.74,
+        "std": 1.67,
+        "ci_95": [
+          31.97,
+          37.57
+        ]
+      },
+      "bot_dwell_sec": {
+        "mean": 20.23,
+        "std": 1.2
+      },
+      "apt_dwell_sec": {
+        "mean": 14.51,
+        "std": 0.96
+      },
+      "benign_latency_penalty_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 32.0,
+        "mean_credentials_captured": 7.0,
+        "mean_commands_logged": 3.0,
+        "mean_canaries_tracked": 0.0
+      },
+      "cpu_overhead_us_per_req": {
+        "mean": 24.79,
+        "std": 1.03
+      },
+      "dwell_expansion_ratio": 5.3,
+      "intel_yield_expansion_ratio": 5.33
+    },
+    "FULL_EADL": {
+      "attacker_dwell_sec": {
+        "mean": 116.29,
+        "std": 5.56,
+        "ci_95": [
+          108.63,
+          125.84
+        ]
+      },
+      "bot_dwell_sec": {
+        "mean": 52.45,
+        "std": 2.82
+      },
+      "apt_dwell_sec": {
+        "mean": 63.84,
+        "std": 4.64
+      },
+      "benign_latency_penalty_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 30.0,
+        "mean_credentials_captured": 7.0,
+        "mean_commands_logged": 4.0,
+        "mean_canaries_tracked": 2.0
+      },
+      "cpu_overhead_us_per_req": {
+        "mean": 474.79,
+        "std": 1.03
+      },
+      "dwell_expansion_ratio": 17.75,
+      "intel_yield_expansion_ratio": 5.0
+    },
+    "EADL_NO_ML": {
+      "attacker_dwell_sec": {
+        "mean": 85.32,
+        "std": 3.91,
+        "ci_95": [
+          79.76,
+          91.72
+        ]
+      },
+      "bot_dwell_sec": {
+        "mean": 40.31,
+        "std": 2.17
+      },
+      "apt_dwell_sec": {
+        "mean": 45.01,
+        "std": 3.15
+      },
+      "benign_latency_penalty_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 26.0,
+        "mean_credentials_captured": 7.0,
+        "mean_commands_logged": 2.0,
+        "mean_canaries_tracked": 2.0
+      },
+      "cpu_overhead_us_per_req": {
+        "mean": 134.79,
+        "std": 1.03
+      },
+      "dwell_expansion_ratio": 13.03,
+      "intel_yield_expansion_ratio": 4.33
+    },
+    "EADL_NO_BEHAVIOR": {
+      "attacker_dwell_sec": {
+        "mean": 70.92,
+        "std": 2.99,
+        "ci_95": [
+          65.74,
+          75.42
+        ]
+      },
+      "bot_dwell_sec": {
+        "mean": 45.08,
+        "std": 2.59
+      },
+      "apt_dwell_sec": {
+        "mean": 25.83,
+        "std": 1.93
+      },
+      "benign_latency_penalty_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "intelligence_yield": {
+        "mean_total_iocs": 35.0,
+        "mean_credentials_captured": 6.0,
+        "mean_commands_logged": 2.0,
+        "mean_canaries_tracked": 1.0
+      },
+      "cpu_overhead_us_per_req": {
+        "mean": 404.79,
+        "std": 1.03
+      },
+      "dwell_expansion_ratio": 10.83,
+      "intel_yield_expansion_ratio": 5.83
+    }
+  }
+}

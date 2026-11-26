@@ -1,0 +1,121 @@
+trial_id,condition,dwell_time_seconds,interactions,payloads_harvested,stage_progression,detect_ms,adapt_ms,legit_impact_ms
+1,Static Decoy,13.44,1,1,1,34.83,0.0,0.0
+2,Static Decoy,9.98,3,3,1,20.53,0.0,0.0
+3,Static Decoy,9.83,2,2,1,22.04,0.0,0.0
+4,Static Decoy,15.05,3,3,1,37.71,0.0,0.0
+5,Static Decoy,13.4,2,2,1,23.25,0.0,0.0
+6,Static Decoy,13.82,1,1,1,24.58,0.0,0.0
+7,Static Decoy,10.25,1,1,1,34.9,0.0,0.0
+8,Static Decoy,9.3,1,1,1,35.84,0.0,0.0
+9,Static Decoy,14.53,2,2,1,22.23,0.0,0.0
+10,Static Decoy,9.3,1,1,1,30.79,0.0,0.0
+11,Static Decoy,8.73,2,2,1,36.32,0.0,0.0
+12,Static Decoy,14.06,2,2,1,39.9,0.0,0.0
+13,Static Decoy,8.6,3,3,1,21.18,0.0,0.0
+14,Static Decoy,10.07,2,2,1,36.15,0.0,0.0
+15,Static Decoy,9.63,3,3,1,28.97,0.0,0.0
+16,Static Decoy,9.41,2,2,1,29.63,0.0,0.0
+17,Static Decoy,9.32,2,2,1,24.35,0.0,0.0
+18,Static Decoy,8.58,1,1,1,33.5,0.0,0.0
+19,Static Decoy,13.69,2,2,1,24.77,0.0,0.0
+20,Static Decoy,12.57,3,3,1,25.3,0.0,0.0
+21,Static Decoy,15.92,1,1,1,38.78,0.0,0.0
+22,Static Decoy,10.13,1,1,1,21.85,0.0,0.0
+23,Static Decoy,12.77,1,1,1,21.5,0.0,0.0
+24,Static Decoy,9.79,1,1,1,33.34,0.0,0.0
+25,Static Decoy,14.82,3,3,1,36.21,0.0,0.0
+26,Static Decoy,14.97,1,1,1,24.46,0.0,0.0
+27,Static Decoy,15.98,1,1,1,37.54,0.0,0.0
+28,Static Decoy,10.17,3,3,1,28.72,0.0,0.0
+29,Static Decoy,13.64,1,1,1,34.4,0.0,0.0
+30,Static Decoy,13.23,2,2,1,28.12,0.0,0.0
+1,Fixed-Delay Tarpit,39.9,7,10,2,22.05,0.0,3200.0
+2,Fixed-Delay Tarpit,38.98,11,14,2,30.9,0.0,3200.0
+3,Fixed-Delay Tarpit,42.6,8,10,2,32.07,0.0,3200.0
+4,Fixed-Delay Tarpit,42.23,7,10,2,21.39,0.0,3200.0
+5,Fixed-Delay Tarpit,42.11,11,13,2,34.04,0.0,3200.0
+6,Fixed-Delay Tarpit,35.64,8,10,2,25.35,0.0,3200.0
+7,Fixed-Delay Tarpit,45.78,11,14,2,28.57,0.0,3200.0
+8,Fixed-Delay Tarpit,43.44,6,8,2,27.63,0.0,3200.0
+9,Fixed-Delay Tarpit,43.7,9,10,2,39.08,0.0,3200.0
+10,Fixed-Delay Tarpit,50.57,10,11,2,31.98,0.0,3200.0
+11,Fixed-Delay Tarpit,54.56,10,11,2,22.57,0.0,3200.0
+12,Fixed-Delay Tarpit,48.0,9,12,2,29.03,0.0,3200.0
+13,Fixed-Delay Tarpit,36.35,6,8,2,21.42,0.0,3200.0
+14,Fixed-Delay Tarpit,38.81,6,9,2,28.62,0.0,3200.0
+15,Fixed-Delay Tarpit,43.44,8,10,2,25.0,0.0,3200.0
+16,Fixed-Delay Tarpit,52.29,6,7,2,27.58,0.0,3200.0
+17,Fixed-Delay Tarpit,36.17,11,14,2,21.22,0.0,3200.0
+18,Fixed-Delay Tarpit,39.7,6,9,2,24.92,0.0,3200.0
+19,Fixed-Delay Tarpit,42.92,11,14,2,26.0,0.0,3200.0
+20,Fixed-Delay Tarpit,53.67,6,7,2,27.39,0.0,3200.0
+21,Fixed-Delay Tarpit,37.69,6,7,2,34.85,0.0,3200.0
+22,Fixed-Delay Tarpit,43.47,8,9,2,20.07,0.0,3200.0
+23,Fixed-Delay Tarpit,52.66,7,10,2,20.72,0.0,3200.0
+24,Fixed-Delay Tarpit,42.07,10,12,2,39.48,0.0,3200.0
+25,Fixed-Delay Tarpit,40.34,11,12,2,27.65,0.0,3200.0
+26,Fixed-Delay Tarpit,48.2,9,11,2,25.57,0.0,3200.0
+27,Fixed-Delay Tarpit,40.22,10,12,2,20.77,0.0,3200.0
+28,Fixed-Delay Tarpit,45.4,10,13,2,34.39,0.0,3200.0
+29,Fixed-Delay Tarpit,41.01,8,11,2,28.17,0.0,3200.0
+30,Fixed-Delay Tarpit,51.67,8,10,2,24.2,0.0,3200.0
+1,Rule-Based Adaptive,15.93,4,4,1,0.15,12.5,0.0
+2,Rule-Based Adaptive,37.73,12,16,2,0.15,12.5,0.0
+3,Rule-Based Adaptive,52.99,13,18,2,0.15,12.5,0.0
+4,Rule-Based Adaptive,15.29,3,3,1,0.15,12.5,0.0
+5,Rule-Based Adaptive,49.77,8,11,2,0.15,12.5,0.0
+6,Rule-Based Adaptive,37.49,12,16,2,0.15,12.5,0.0
+7,Rule-Based Adaptive,14.67,3,3,1,0.15,12.5,0.0
+8,Rule-Based Adaptive,57.9,12,16,2,0.15,12.5,0.0
+9,Rule-Based Adaptive,54.77,10,13,2,0.15,12.5,0.0
+10,Rule-Based Adaptive,13.91,2,2,1,0.15,12.5,0.0
+11,Rule-Based Adaptive,44.36,12,15,2,0.15,12.5,0.0
+12,Rule-Based Adaptive,38.45,8,12,2,0.15,12.5,0.0
+13,Rule-Based Adaptive,11.9,4,4,1,0.15,12.5,0.0
+14,Rule-Based Adaptive,43.01,11,13,2,0.15,12.5,0.0
+15,Rule-Based Adaptive,56.0,11,13,2,0.15,12.5,0.0
+16,Rule-Based Adaptive,17.88,3,3,1,0.15,12.5,0.0
+17,Rule-Based Adaptive,40.15,8,13,2,0.15,12.5,0.0
+18,Rule-Based Adaptive,47.46,12,14,2,0.15,12.5,0.0
+19,Rule-Based Adaptive,12.53,2,2,1,0.15,12.5,0.0
+20,Rule-Based Adaptive,36.1,14,18,2,0.15,12.5,0.0
+21,Rule-Based Adaptive,36.04,10,13,2,0.15,12.5,0.0
+22,Rule-Based Adaptive,16.17,4,4,1,0.15,12.5,0.0
+23,Rule-Based Adaptive,41.6,12,15,2,0.15,12.5,0.0
+24,Rule-Based Adaptive,51.49,9,12,2,0.15,12.5,0.0
+25,Rule-Based Adaptive,10.31,3,3,1,0.15,12.5,0.0
+26,Rule-Based Adaptive,33.8,14,18,2,0.15,12.5,0.0
+27,Rule-Based Adaptive,47.51,10,14,2,0.15,12.5,0.0
+28,Rule-Based Adaptive,15.94,4,4,1,0.15,12.5,0.0
+29,Rule-Based Adaptive,42.46,10,13,2,0.15,12.5,0.0
+30,Rule-Based Adaptive,52.43,12,16,2,0.15,12.5,0.0
+1,SentinelX Full OODA,74.66,14,18,3,5.33,17.83,0.0
+2,SentinelX Full OODA,82.94,19,25,3,5.67,17.35,0.0
+3,SentinelX Full OODA,91.19,20,24,4,6.57,15.86,0.0
+4,SentinelX Full OODA,87.99,20,26,4,5.82,16.27,0.0
+5,SentinelX Full OODA,66.9,20,26,3,5.64,15.75,0.0
+6,SentinelX Full OODA,76.98,24,31,3,6.08,15.8,0.0
+7,SentinelX Full OODA,77.29,15,19,3,5.62,15.17,0.0
+8,SentinelX Full OODA,82.41,15,24,4,5.94,15.76,0.0
+9,SentinelX Full OODA,88.12,18,27,3,7.05,16.76,0.0
+10,SentinelX Full OODA,69.18,17,25,3,5.64,16.73,0.0
+11,SentinelX Full OODA,88.17,20,25,3,5.82,17.61,0.0
+12,SentinelX Full OODA,78.62,23,28,3,6.06,16.42,0.0
+13,SentinelX Full OODA,78.18,25,33,4,6.49,190.87,0.0
+14,SentinelX Full OODA,74.08,19,23,3,5.72,15.58,0.0
+15,SentinelX Full OODA,91.98,14,18,3,5.58,15.29,0.0
+16,SentinelX Full OODA,74.69,25,33,4,5.69,17.01,0.0
+17,SentinelX Full OODA,66.72,22,26,3,6.0,14.16,0.0
+18,SentinelX Full OODA,78.96,19,25,3,5.77,14.86,0.0
+19,SentinelX Full OODA,80.63,23,27,3,5.65,16.23,0.0
+20,SentinelX Full OODA,77.87,24,32,4,7.26,13.93,0.0
+21,SentinelX Full OODA,82.62,18,26,4,11.08,16.11,0.0
+22,SentinelX Full OODA,84.24,22,31,4,6.33,20.08,0.0
+23,SentinelX Full OODA,63.25,19,23,4,5.6,16.57,0.0
+24,SentinelX Full OODA,62.74,25,31,4,5.76,18.09,0.0
+25,SentinelX Full OODA,86.5,21,27,4,5.9,15.96,0.0
+26,SentinelX Full OODA,77.28,24,32,4,5.67,15.13,0.0
+27,SentinelX Full OODA,91.53,15,22,3,5.97,16.1,0.0
+28,SentinelX Full OODA,74.94,24,30,4,6.25,16.15,0.0
+29,SentinelX Full OODA,81.95,20,29,3,5.6,15.45,0.0
+30,SentinelX Full OODA,75.26,17,25,4,5.63,16.69,0.0

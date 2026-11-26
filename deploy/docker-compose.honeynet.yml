@@ -1,0 +1,130 @@
+# ==============================================================================
+# SENTINELX – PRODUCTION HONEYNET DEPLOYMENT MANIFEST
+# Isolated DMZ Multi-Protocol Honeynet (Cowrie, Dionaea, OpenCanary, Collector)
+# ==============================================================================
+
+version: '3.8'
+
+services:
+  # ----------------------------------------------------------------------------
+  # 1. Cowrie SSH & Telnet Medium/High-Interaction Honeypot
+  # ----------------------------------------------------------------------------
+  cowrie:
+    image: cowrie/cowrie:latest
+    container_name: sentinelx-cowrie
+    restart: unless-stopped
+    networks:
+      - honeynet-dmz
+    ports:
+      # Expose decoy SSH on host port 22 (or 2222) and Telnet on 2323
+      - "2222:2222"
+      - "2223:2223"
+    environment:
+      - COWRIE_HONEYPOT_HOSTNAME=corp-app-server-01
+      - COWRIE_SSH_LISTEN_PORT=2222
+      - COWRIE_TELNET_LISTEN_PORT=2223
+    volumes:
+      - cowrie-logs:/cowrie/var/log/cowrie
+      - cowrie-tty:/cowrie/var/lib/cowrie/tty
+      - ./cowrie.cfg:/cowrie/cowrie-git/etc/cowrie.cfg:ro
+    security_opt:
+      - no-new-privileges:true
+    read_only: false
+    deploy:
+      resources:
+        limits:
+          cpus: '0.75'
+          memory: 512M
+          pids: 150
+
+  # ----------------------------------------------------------------------------
+  # 2. Dionaea Multi-Protocol Malware & Vulnerability Decoy
+  # ----------------------------------------------------------------------------
+  dionaea:
+    image: dinotools/dionaea:latest
+    container_name: sentinelx-dionaea
+    restart: unless-stopped
+    networks:
+      - honeynet-dmz
+    ports:
+      - "8080:80"     # Simulated vulnerable HTTP
+      - "8445:445"    # Simulated vulnerable SMB
+      - "33060:3306"  # Simulated MySQL
+      - "14330:1433"  # Simulated MSSQL
+    volumes:
+      - dionaea-logs:/opt/dionaea/var/log
+      - dionaea-binaries:/opt/dionaea/var/dionaea/binaries
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        limits:
+          cpus: '0.75'
+          memory: 512M
+          pids: 150
+
+  # ----------------------------------------------------------------------------
+  # 3. OpenCanary Sensor Node
+  # ----------------------------------------------------------------------------
+  opencanary:
+    image: p1r/opencanary:latest
+    container_name: sentinelx-opencanary
+    restart: unless-stopped
+    networks:
+      - honeynet-dmz
+    ports:
+      - "2121:21"     # Decoy FTP
+      - "8008:80"     # Decoy Admin Portal
+    volumes:
+      - opencanary-logs:/var/tmp
+      - ./opencanary.conf:/etc/opencanaryd/opencanary.conf:ro
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        limits:
+          cpus: '0.50'
+          memory: 256M
+          pids: 100
+
+  # ----------------------------------------------------------------------------
+  # 4. SentinelX Log Collector Sidecar Agent
+  # ----------------------------------------------------------------------------
+  collector:
+    image: python:3.13-slim
+    container_name: sentinelx-collector
+    restart: unless-stopped
+    networks:
+      - honeynet-dmz
+    volumes:
+      - cowrie-logs:/logs/cowrie:ro
+      - dionaea-logs:/logs/dionaea:ro
+      - opencanary-logs:/logs/opencanary:ro
+      - ./collector_sidecar.py:/app/collector_sidecar.py:ro
+    working_dir: /app
+    command: ["python", "-u", "collector_sidecar.py"]
+    environment:
+      - SENTINELX_API_URL=http://host.docker.internal:8000
+      - COWRIE_LOG_PATH=/logs/cowrie/cowrie.json
+      - OPENCANARY_LOG_PATH=/logs/opencanary/opencanary.log
+      - POLL_INTERVAL_SECONDS=2
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      - cowrie
+      - dionaea
+      - opencanary
+
+networks:
+  honeynet-dmz:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
+
+volumes:
+  cowrie-logs:
+  cowrie-tty:
+  dionaea-logs:
+  dionaea-binaries:
+  opencanary-logs:

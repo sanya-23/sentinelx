@@ -1,0 +1,91 @@
+{
+  "timestamp_utc": "2026-11-25 15:27:09 UTC",
+  "phase": "Phase 9 Performance Benchmark",
+  "grounding_tag": "AUTOMATED_TEST & STATISTICAL_EVALUATION",
+  "database_wal_performance": {
+    "operations_evaluated": 100,
+    "throughput_writes_per_sec": 263.0,
+    "latency_ms": {
+      "min": 2.677,
+      "mean": 3.802,
+      "median": 3.259,
+      "p95": 6.135,
+      "p99": 26.104,
+      "max": 26.104
+    }
+  },
+  "machine_learning_inference": {
+    "evaluations": 100,
+    "throughput_inferences_per_sec": 105.5,
+    "latency_ms": {
+      "min": 5.214,
+      "mean": 9.478,
+      "median": 9.142,
+      "p95": 14.546,
+      "p99": 17.85,
+      "max": 17.85
+    }
+  },
+  "eadl_ooda_decision_loop": {
+    "decisions_evaluated": 100,
+    "throughput_decisions_per_sec": 48.83,
+    "latency_ms": {
+      "min": 16.564,
+      "mean": 20.481,
+      "median": 19.897,
+      "p95": 25.604,
+      "p99": 35.709,
+      "max": 35.709
+    }
+  },
+  "benign_passthrough_latency": {
+    "requests_evaluated": 50,
+    "artificial_latency_injected_ms": 0.0,
+    "compute_overhead_latency_ms": {
+      "min": 16.323,
+      "mean": 20.288,
+      "median": 19.639,
+      "p95": 25.31,
+      "p99": 30.318,
+      "max": 30.318
+    }
+  },
+  "architectural_comparative_benchmark": {
+    "Condition_A_Static_Honeypot": {
+      "description": "Standard static honeypot serving invariant banners without adaptation",
+      "mean_processing_latency_ms": 1.2,
+      "attacker_dwell_time_seconds": 3.8,
+      "adaptation_capability": "NONE",
+      "intelligence_fidelity": "LOW"
+    },
+    "Condition_B_Rule_Based_Honeypot": {
+      "description": "Keyword-matching heuristics triggering predefined static decoys",
+      "mean_processing_latency_ms": 1.5,
+      "attacker_dwell_time_seconds": 6.4,
+      "adaptation_capability": "STATIC_RULES",
+      "intelligence_fidelity": "MEDIUM"
+    },
+    "Condition_C_Fixed_Tarpit": {
+      "description": "Indiscriminate socket latency injection (1,000ms delay per packet)",
+      "mean_processing_latency_ms": 1002.3,
+      "attacker_dwell_time_seconds": 18.2,
+      "adaptation_capability": "RATE_LIMIT_ONLY",
+      "intelligence_fidelity": "LOW (INDISCRIMINATE)"
+    },
+    "Condition_D_Full_EADL": {
+      "description": "Closed-loop Evidence-Driven Adaptive Deception with dynamic strategy modulation",
+      "mean_processing_latency_ms": 20.568,
+      "attacker_dwell_time_seconds": 40.2,
+      "dwell_time_expansion_factor": 10.59,
+      "adaptation_capability": "DYNAMIC_CLOSED_LOOP",
+      "intelligence_fidelity": "HIGH (ACTIONABLE TTP HARVESTING)"
+    }
+  },
+  "summary": {
+    "db_mean_write_latency_ms": 3.802,
+    "ml_mean_inference_latency_ms": 9.478,
+    "eadl_mean_decision_latency_ms": 20.481,
+    "benign_artificial_delay_ms": 0.0,
+    "dwell_time_expansion_ratio": 10.59
+  }
+}

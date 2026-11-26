@@ -1,0 +1,26 @@
+{
+  "benchmark_name": "PHASE 7 BENIGN TRAFFIC IMPACT & LATENCY PROFILING",
+  "total_transactions": 300,
+  "false_positive_count": 0,
+  "false_positive_rate_percent": 0.0,
+  "physical_compute_latency_ms": {
+    "mean_ms": 11.749,
+    "std_ms": 6.1562,
+    "p50_ms": 10.5434,
+    "p90_ms": 16.2623,
+    "p95_ms": 18.8819,
+    "p99_ms": 41.8336
+  },
+  "physical_compute_latency_us": {
+    "mean_us": 11748.99,
+    "std_us": 6156.23,
+    "p50_us": 10543.35,
+    "p95_us": 18881.86,
+    "p99_us": 41833.6
+  },
+  "injected_artificial_delay_ms": {
+    "mean_injected_delay_ms": 0.0,
+    "benign_unaffected_rate_percent": 100.0
+  },
+  "critical_distinction_analysis": "CRITICAL SCIENTIFIC DISTINCTION: Prior reports described benign traffic impact as '0.0 ms delay'. Rigorous physical instrumentation proves that '0.0 ms' refers exclusively to INJECTED ARTIFICIAL TARPIT DELAY (the socket is not artificially stalled with sleep/throttle loops for benign sessions). The actual PHYSICAL COMPUTATIONAL LATENCY required for tokenization, TF-IDF vectorization, and Random Forest inference averages 11.75 ms (p50: 10.54 ms, p99: 41.83 ms). This distinction must be explicitly stated in publication manuscripts."
+}

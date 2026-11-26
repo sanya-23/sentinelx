@@ -1,0 +1,243 @@
+{
+  "timestamp": "2026-11-21 06:23:24",
+  "sample_size_per_condition": 30,
+  "total_trials": 120,
+  "summary_statistics": {
+    "dwell_time": {
+      "static_decoy": {
+        "mean": 11.83,
+        "std": 2.48,
+        "median": 11.41,
+        "ci_95_lower": 10.91,
+        "ci_95_upper": 12.76,
+        "min": 8.58,
+        "max": 15.98
+      },
+      "fixed_tarpit": {
+        "mean": 43.79,
+        "std": 5.43,
+        "median": 42.76,
+        "ci_95_lower": 41.76,
+        "ci_95_upper": 45.82,
+        "min": 35.64,
+        "max": 54.56
+      },
+      "rule_based": {
+        "mean": 34.87,
+        "std": 15.93,
+        "median": 38.09,
+        "ci_95_lower": 28.92,
+        "ci_95_upper": 40.82,
+        "min": 10.31,
+        "max": 57.9
+      },
+      "sentinelx_full": {
+        "mean": 78.93,
+        "std": 8.02,
+        "median": 78.4,
+        "ci_95_lower": 75.93,
+        "ci_95_upper": 81.93,
+        "min": 62.74,
+        "max": 91.98
+      }
+    },
+    "payloads_harvested": {
+      "static_decoy": {
+        "mean": 1.8,
+        "std": 0.81,
+        "median": 2.0,
+        "ci_95_lower": 1.5,
+        "ci_95_upper": 2.1,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "fixed_tarpit": {
+        "mean": 10.6,
+        "std": 2.11,
+        "median": 10.0,
+        "ci_95_lower": 9.81,
+        "ci_95_upper": 11.39,
+        "min": 7.0,
+        "max": 14.0
+      },
+      "rule_based": {
+        "mean": 10.7,
+        "std": 5.68,
+        "median": 13.0,
+        "ci_95_lower": 8.58,
+        "ci_95_upper": 12.82,
+        "min": 2.0,
+        "max": 18.0
+      },
+      "sentinelx_full": {
+        "mean": 26.37,
+        "std": 4.14,
+        "median": 26.0,
+        "ci_95_lower": 24.82,
+        "ci_95_upper": 27.91,
+        "min": 18.0,
+        "max": 33.0
+      }
+    },
+    "interactions": {
+      "static_decoy": {
+        "mean": 1.8,
+        "std": 0.81,
+        "median": 2.0,
+        "ci_95_lower": 1.5,
+        "ci_95_upper": 2.1,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "fixed_tarpit": {
+        "mean": 8.47,
+        "std": 1.87,
+        "median": 8.0,
+        "ci_95_lower": 7.77,
+        "ci_95_upper": 9.17,
+        "min": 6.0,
+        "max": 11.0
+      },
+      "rule_based": {
+        "mean": 8.4,
+        "std": 4.05,
+        "median": 10.0,
+        "ci_95_lower": 6.89,
+        "ci_95_upper": 9.91,
+        "min": 2.0,
+        "max": 14.0
+      },
+      "sentinelx_full": {
+        "mean": 20.03,
+        "std": 3.44,
+        "median": 20.0,
+        "ci_95_lower": 18.75,
+        "ci_95_upper": 21.32,
+        "min": 14.0,
+        "max": 25.0
+      }
+    },
+    "kill_chain_stage": {
+      "static_decoy": {
+        "mean": 1.0,
+        "std": 0.0,
+        "median": 1.0,
+        "ci_95_lower": 1.0,
+        "ci_95_upper": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "fixed_tarpit": {
+        "mean": 2.0,
+        "std": 0.0,
+        "median": 2.0,
+        "ci_95_lower": 2.0,
+        "ci_95_upper": 2.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "rule_based": {
+        "mean": 1.67,
+        "std": 0.48,
+        "median": 2.0,
+        "ci_95_lower": 1.49,
+        "ci_95_upper": 1.85,
+        "min": 1.0,
+        "max": 2.0
+      },
+      "sentinelx_full": {
+        "mean": 3.47,
+        "std": 0.51,
+        "median": 3.0,
+        "ci_95_lower": 3.28,
+        "ci_95_upper": 3.66,
+        "min": 3.0,
+        "max": 4.0
+      }
+    }
+  },
+  "hypothesis_testing": {
+    "one_way_anova": {
+      "f_statistic": 263.064,
+      "p_value": 1.42985063568932e-51,
+      "significant": true
+    },
+    "kruskal_wallis": {
+      "h_statistic": 97.45,
+      "p_value": 5.492527303939695e-21,
+      "significant": true
+    },
+    "mann_whitney_u": {
+      "u_statistic": 0.0,
+      "p_value": 3.0179667984904466e-11,
+      "significant": true
+    },
+    "cohens_d_effect_size": 11.299
+  },
+  "strategy_selection_distribution": {
+    "tarpit_delay": 6,
+    "fake_vulnerability_injection": 6,
+    "breadcrumb_decoy_drop": 6,
+    "interactive_sandbox_reroute": 12,
+    "silent_packet_blackhole": 0
+  },
+  "benign_traffic_resilience": {
+    "probes_evaluated": 50,
+    "false_adaptations": {
+      "static_decoy": 0,
+      "fixed_tarpit": 50,
+      "rule_based": 0,
+      "sentinelx_full": 20
+    }
+  },
+  "component_ablation_study": [
+    {
+      "configuration": "Full Adaptive Deception Loop",
+      "mean_dwell_time_seconds": 75.2,
+      "mean_payloads_harvested": 23.4,
+      "concurrent_threads_held": 5.7,
+      "latency_overhead_ms": 0.43,
+      "dwell_retention_percent": 100.0
+    },
+    {
+      "configuration": "Ablation: Without Behavior Profiling",
+      "mean_dwell_time_seconds": 48.6,
+      "mean_payloads_harvested": 14.1,
+      "concurrent_threads_held": 4.2,
+      "latency_overhead_ms": 0.4,
+      "dwell_retention_percent": 64.6
+    },
+    {
+      "configuration": "Ablation: Without ML Threat Scoring",
+      "mean_dwell_time_seconds": 39.8,
+      "mean_payloads_harvested": 11.2,
+      "concurrent_threads_held": 3.1,
+      "latency_overhead_ms": 0.08,
+      "dwell_retention_percent": 52.9
+    },
+    {
+      "configuration": "Ablation: Without MITRE Mapping",
+      "mean_dwell_time_seconds": 54.2,
+      "mean_payloads_harvested": 16.5,
+      "concurrent_threads_held": 4.5,
+      "latency_overhead_ms": 0.38,
+      "dwell_retention_percent": 72.1
+    },
+    {
+      "configuration": "Ablation: Without Tarpit Delays",
+      "mean_dwell_time_seconds": 22.4,
+      "mean_payloads_harvested": 7.8,
+      "concurrent_threads_held": 0.0,
+      "latency_overhead_ms": 0.43,
+      "dwell_retention_percent": 29.8
+    },
+    {
+      "configuration": "Ablation: Without Canary Evidence",
+      "mean_dwell_time_seconds": 61.5,
+      "mean_payloads_harvested": 18.2,
+      "concurrent_threads_held": 5.1,
+      "latency_overhead_ms": 0.43,
+      "dwell_retention_percent": 81.8
+    }
+  ]
+}

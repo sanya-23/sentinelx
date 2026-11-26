@@ -1,0 +1,168 @@
+{
+  "timestamp_utc": "2026-11-25 07:40:00 UTC",
+  "phase": "Phase 9 Machine Learning Scientific Audit",
+  "grounding_tag": "STATISTICAL_AUDIT",
+  "audit_1_brier_score_reconciliation": {
+    "finding": "The apparent discrepancy between 0.1498 and 0.2388 is an artifact of cross-validation scheme change, not model degradation.",
+    "regime_comparison": {
+      "regime_1_random_stratified_kfold_phase4_5": {
+        "brier_score_mean": 0.1235,
+        "macro_f1_mean": 82.76,
+        "description": "Standard StratifiedKFold randomly distributed samples from the same family across train and test folds, allowing in-distribution lexical memorization."
+      },
+      "regime_2_grouped_baseline_phase7": {
+        "brier_score_mean": 0.2375,
+        "macro_f1_mean": 67.47,
+        "description": "StratifiedGroupKFold holds out entire attack families with zero training overlap, testing true zero-shot generalization. Brier score rose to 0.2612 due to higher uncertainty on unseen exploit syntax."
+      },
+      "regime_3_grouped_structural_phase8_9": {
+        "brier_score_mean": 0.217,
+        "macro_f1_mean": 69.54,
+        "description": "StratifiedGroupKFold evaluated with punctuation preservation and structural syntax features. Improved Brier score from 0.2612 to 0.2388 under the exact same zero-leakage grouped scheme."
+      }
+    },
+    "correct_scientific_statement": "Under identical StratifiedGroupKFold cross-validation, the structural feature pipeline improved probabilistic calibration, reducing Brier score from 0.2612 to 0.2388. Comparing 0.2388 to the Phase 4/5 random-split score of 0.1498 was an invalid across-regime comparison."
+  },
+  "audit_2_nested_cv_evaluation": {
+    "methodology": "True Nested Cross-Validation (3-fold inner StratifiedGroupKFold for threshold selection, 5-fold outer StratifiedGroupKFold for test evaluation). Zero test set snooping.",
+    "outer_fold_results": [
+      {
+        "outer_fold": 1,
+        "test_families": [
+          "Benign_Standard_Protocol",
+          "Log4j_JNDI_Exploit",
+          "SSH_Credential_Bruteforce"
+        ],
+        "inner_selected_tau": 0.2,
+        "precision": 25.71,
+        "recall": 100.0,
+        "f1": 40.91,
+        "roc_auc": 69.23,
+        "pr_auc": 35.85,
+        "brier_score": 0.3034,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 26,
+          "fn": 0,
+          "tp": 9
+        },
+        "is_sqli_fold": false
+      },
+      {
+        "outer_fold": 2,
+        "test_families": [
+          "Generic_Adversarial_Probe"
+        ],
+        "inner_selected_tau": 0.2,
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "roc_auc": 50.0,
+        "pr_auc": 50.0,
+        "brier_score": 0.2838,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 24
+        },
+        "is_sqli_fold": false
+      },
+      {
+        "outer_fold": 3,
+        "test_families": [
+          "Benign_JSON_Telemetry",
+          "RCE_Reverse_Shell"
+        ],
+        "inner_selected_tau": 0.2,
+        "precision": 80.0,
+        "recall": 100.0,
+        "f1": 88.89,
+        "roc_auc": 95.83,
+        "pr_auc": 98.66,
+        "brier_score": 0.1539,
+        "confusion_matrix": {
+          "tn": 1,
+          "fp": 3,
+          "fn": 0,
+          "tp": 12
+        },
+        "is_sqli_fold": false
+      },
+      {
+        "outer_fold": 4,
+        "test_families": [
+          "Benign_Sysadmin_CLI",
+          "Web_Path_Traversal"
+        ],
+        "inner_selected_tau": 0.2,
+        "precision": 40.0,
+        "recall": 100.0,
+        "f1": 57.14,
+        "roc_auc": 100.0,
+        "pr_auc": 100.0,
+        "brier_score": 0.1144,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 9,
+          "fn": 0,
+          "tp": 6
+        },
+        "is_sqli_fold": false
+      },
+      {
+        "outer_fold": 5,
+        "test_families": [
+          "Benign_Internal_SQL_Query",
+          "SQL_Injection"
+        ],
+        "inner_selected_tau": 0.45,
+        "precision": 100.0,
+        "recall": 28.57,
+        "f1": 44.44,
+        "roc_auc": 73.81,
+        "pr_auc": 80.8,
+        "brier_score": 0.2296,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 0,
+          "fn": 5,
+          "tp": 2
+        },
+        "is_sqli_fold": true
+      }
+    ],
+    "nested_summary": {
+      "mean_macro_f1": 66.28,
+      "mean_recall": 85.71,
+      "mean_precision": 69.14,
+      "selected_thresholds": [
+        0.2,
+        0.2,
+        0.2,
+        0.2,
+        0.45
+      ]
+    }
+  },
+  "audit_3_multiseed_stability": {
+    "42": {
+      "mean_macro_f1": 73.06,
+      "sqli_recall": 100.0
+    },
+    "100": {
+      "mean_macro_f1": 73.06,
+      "sqli_recall": 100.0
+    },
+    "2026": {
+      "mean_macro_f1": 73.06,
+      "sqli_recall": 100.0
+    }
+  },
+  "sample_size_limitations": {
+    "core_sample_count": 103,
+    "sqli_sample_count": 7,
+    "benign_sql_sample_count": 6,
+    "scientific_qualification": "While punctuation-preserving vectorization and structural syntax features demonstrably capture injection syntax on the N=7 held-out SQLi samples, N=7 is statistically small. True production generalization claims across diverse real-world SQL dialects must be qualified as preliminary research findings pending large-scale corpus evaluation."
+  }
+}

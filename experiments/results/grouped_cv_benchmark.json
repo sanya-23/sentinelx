@@ -1,0 +1,1036 @@
+{
+  "timestamp": "2026-11-21 08:59:09 UTC",
+  "methodology": "Strict Grouped Cross-Validation (StratifiedGroupKFold) & Independent OOD Evaluation",
+  "leakage_controls": {
+    "attack_family_grouping": true,
+    "strict_in_fold_vectorization": true,
+    "synthetic_variation_leakage_prevented": true
+  },
+  "grouped_cross_validation": {
+    "precision": {
+      "mean": 87.2,
+      "std": 28.62,
+      "ci_95_lower": 51.67,
+      "ci_95_upper": 100.0
+    },
+    "recall": {
+      "mean": 69.52,
+      "std": 35.58,
+      "ci_95_lower": 25.35,
+      "ci_95_upper": 100.0
+    },
+    "f1": {
+      "mean": 67.47,
+      "std": 29.34,
+      "ci_95_lower": 31.04,
+      "ci_95_upper": 100.0
+    },
+    "roc_auc": {
+      "mean": 73.88,
+      "std": 23.34,
+      "ci_95_lower": 44.91,
+      "ci_95_upper": 100.0
+    },
+    "brier_score_mean": 0.2375,
+    "aggregated_confusion_matrix": {
+      "tn": 29,
+      "fp": 16,
+      "fn": 19,
+      "tp": 39
+    }
+  },
+  "out_of_distribution_evaluation": {
+    "samples_evaluated": 121,
+    "malicious_samples": 71,
+    "benign_samples": 50,
+    "precision": 95.74,
+    "recall": 63.38,
+    "f1_score": 76.27,
+    "roc_auc": 0.853,
+    "pr_auc": 0.9124,
+    "confusion_matrix": {
+      "tn": 48,
+      "fp": 2,
+      "fn": 26,
+      "tp": 45
+    },
+    "per_family_performance": {
+      "Benign_ALB_HealthCheck": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0694,
+        "label": 0
+      },
+      "Benign_AWS_S3_SigV4_API": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1305,
+        "label": 0
+      },
+      "Benign_Azure_ARM_Get_RG": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2001,
+        "label": 0
+      },
+      "Benign_Browser_Favicon_Fetch": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1538,
+        "label": 0
+      },
+      "Benign_CORS_Preflight_Request": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2109,
+        "label": 0
+      },
+      "Benign_Cargo_Build_Command": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2178,
+        "label": 0
+      },
+      "Benign_Cloudflare_CDN_Cache_Check": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.4852,
+        "label": 0
+      },
+      "Benign_Conditional_HTTP_Head": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.4861,
+        "label": 0
+      },
+      "Benign_Directory_Sync_Telemetry": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0998,
+        "label": 0
+      },
+      "Benign_Docker_Daemon_Ping": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1439,
+        "label": 0
+      },
+      "Benign_Elastic_APM_Metric": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3106,
+        "label": 0
+      },
+      "Benign_GCP_Compute_List": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0802,
+        "label": 0
+      },
+      "Benign_Git_Receive_Pack_Push": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0633,
+        "label": 0
+      },
+      "Benign_Git_Upload_Pack_Probe": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1103,
+        "label": 0
+      },
+      "Benign_Googlebot_Robots_Request": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2316,
+        "label": 0
+      },
+      "Benign_Iostat_Disk_Telemetry": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2733,
+        "label": 0
+      },
+      "Benign_JSON_Log_Entry": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0742,
+        "label": 0
+      },
+      "Benign_JWT_Refresh_Token": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1403,
+        "label": 0
+      },
+      "Benign_Journalctl_Log_Inspection": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2096,
+        "label": 0
+      },
+      "Benign_K8s_API_Get_Pod": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.4929,
+        "label": 0
+      },
+      "Benign_K8s_Node_Event": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0505,
+        "label": 0
+      },
+      "Benign_Kubelet_Liveness": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3724,
+        "label": 0
+      },
+      "Benign_Kubelet_Readiness": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3824,
+        "label": 0
+      },
+      "Benign_LDAP_User_Lookup": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2938,
+        "label": 0
+      },
+      "Benign_Logrotate_Command": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2605,
+        "label": 0
+      },
+      "Benign_Maven_Build_Command": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1836,
+        "label": 0
+      },
+      "Benign_MySQL_Replication_Check": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1764,
+        "label": 0
+      },
+      "Benign_MySQL_Table_Optimize": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3955,
+        "label": 0
+      },
+      "Benign_NPM_Test_Runner": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3592,
+        "label": 0
+      },
+      "Benign_Netstat_Port_Diagnostic": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3397,
+        "label": 0
+      },
+      "Benign_OAuth_JWKS_Key_Fetch": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0763,
+        "label": 0
+      },
+      "Benign_OTel_gRPC_Trace": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2813,
+        "label": 0
+      },
+      "Benign_Okta_Group_Members_Query": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.456,
+        "label": 0
+      },
+      "Benign_OpenSSH_KexInit": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1223,
+        "label": 0
+      },
+      "Benign_Postgres_Size_Query": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2775,
+        "label": 0
+      },
+      "Benign_Postgres_WAL_Replication": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2461,
+        "label": 0
+      },
+      "Benign_Prometheus_Scraper": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.0446,
+        "label": 0
+      },
+      "Benign_REST_Feedback_Submission": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2685,
+        "label": 0
+      },
+      "Benign_REST_Order_Submission": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1475,
+        "label": 0
+      },
+      "Benign_REST_Product_Filter": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.7627,
+        "label": 0
+      },
+      "Benign_REST_Session_Logout": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3087,
+        "label": 0
+      },
+      "Benign_REST_User_Settings": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1077,
+        "label": 0
+      },
+      "Benign_SAML_Metadata_Fetch": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2104,
+        "label": 0
+      },
+      "Benign_SAML_Response_POST": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.5471,
+        "label": 0
+      },
+      "Benign_SQLite_WAL_Config": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1559,
+        "label": 0
+      },
+      "Benign_Spring_Actuator_Metrics": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3399,
+        "label": 0
+      },
+      "Benign_Systemd_Status": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.1038,
+        "label": 0
+      },
+      "Benign_TLS_1.3_Handshake": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.3714,
+        "label": 0
+      },
+      "Benign_TLS_Server_Hello": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.2719,
+        "label": 0
+      },
+      "Benign_Terraform_State_Lock": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.045,
+        "label": 0
+      },
+      "BufferOverflow_FTP_Payload_Overflow": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1753,
+        "label": 1
+      },
+      "CouchDB_Privilege_Escalation": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.97,
+        "label": 1
+      },
+      "DotNet_JsonNet_TypeRCE": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1777,
+        "label": 1
+      },
+      "Elasticsearch_Script_RCE": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.4021,
+        "label": 1
+      },
+      "FastJSON_JNDI_Gadget": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.7155,
+        "label": 1
+      },
+      "Format_String_Memory_Write_Attack": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1638,
+        "label": 1
+      },
+      "GraphQL_Batching_DoS": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8,
+        "label": 1
+      },
+      "GraphQL_Data_Exfil": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.2043,
+        "label": 1
+      },
+      "GraphQL_Field_Enumeration": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.609,
+        "label": 1
+      },
+      "GraphQL_Introspection": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.3083,
+        "label": 1
+      },
+      "GraphQL_Nested_Depth_DoS": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.6004,
+        "label": 1
+      },
+      "GraphQL_Privilege_Escalation": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.4852,
+        "label": 1
+      },
+      "Heap_Spray_Pattern_Fill": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9938,
+        "label": 1
+      },
+      "JBoss_JMX_Serialized_Exploit": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.3918,
+        "label": 1
+      },
+      "Java_CommonsCollections_Gadget": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1479,
+        "label": 1
+      },
+      "LFI_PHP_Input_Stream": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.6041,
+        "label": 1
+      },
+      "LFI_Proc_Self_Environ": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9788,
+        "label": 1
+      },
+      "LOLBin_BITSAdmin_Download": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.7633,
+        "label": 1
+      },
+      "LOLBin_Certutil_Dropper": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.7362,
+        "label": 1
+      },
+      "LOLBin_HH_CHM_Execution": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8982,
+        "label": 1
+      },
+      "LOLBin_MSHTA_VBScript_Dropper": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.7221,
+        "label": 1
+      },
+      "LOLBin_Ransomware_Shadow_Deletion": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.4527,
+        "label": 1
+      },
+      "LOLBin_Regsvr32_Squiblydoo": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8925,
+        "label": 1
+      },
+      "LOLBin_WMIC_Remote_Process_Spawn": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.6564,
+        "label": 1
+      },
+      "Metasploit_Reverse_TCP_Raw_Stager": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.5359,
+        "label": 1
+      },
+      "MongoDB_NoSQL_Injection": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.7303,
+        "label": 1
+      },
+      "MongoDB_Where_Injection": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.96,
+        "label": 1
+      },
+      "NoSQL_Regex_Exfil": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.2115,
+        "label": 1
+      },
+      "Obfuscated_Eval_Shell": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9366,
+        "label": 1
+      },
+      "PHP_Object_Injection": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.2528,
+        "label": 1
+      },
+      "PathTraversal_Absolute_Traverse": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8414,
+        "label": 1
+      },
+      "PathTraversal_Double_Dot_Strip_Bypass": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9129,
+        "label": 1
+      },
+      "PathTraversal_Double_URLEncode": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9838,
+        "label": 1
+      },
+      "PathTraversal_Null_Byte_Truncation": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.941,
+        "label": 1
+      },
+      "PathTraversal_UTF8_Overlong_Bypass": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9397,
+        "label": 1
+      },
+      "PyYAML_Deserialization_RCE": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8261,
+        "label": 1
+      },
+      "Python_Dynamic_Compile_Eval": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8226,
+        "label": 1
+      },
+      "Python_Pickle_RCE": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.804,
+        "label": 1
+      },
+      "Redis_Crontab_Hijack": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8027,
+        "label": 1
+      },
+      "Redis_Lua_Sandbox_Escape": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1849,
+        "label": 1
+      },
+      "SQLi_Arithmetic_Tautology_Bypass": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.4998,
+        "label": 1
+      },
+      "SQLi_Boolean_Blind_Exfil": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8909,
+        "label": 1
+      },
+      "SQLi_Conditional_Subquery_Error": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.3351,
+        "label": 1
+      },
+      "SQLi_MSSQL_Time_Delay": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9838,
+        "label": 1
+      },
+      "SQLi_MSSQL_Xp_Cmdshell": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.5426,
+        "label": 1
+      },
+      "SQLi_MySQL_Sleep_Heavy": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.3831,
+        "label": 1
+      },
+      "SQLi_PostgreSQL_Sleep": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.469,
+        "label": 1
+      },
+      "SQLi_Union_Concat_Dump": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.82,
+        "label": 1
+      },
+      "SSH_Kex_Malformed_Buffer_Probe": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.0064,
+        "label": 1
+      },
+      "SSRF_AWS_IMDSv1": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8199,
+        "label": 1
+      },
+      "SSRF_AWS_IMDSv2": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.6713,
+        "label": 1
+      },
+      "SSRF_Azure_Metadata": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.688,
+        "label": 1
+      },
+      "SSRF_Docker_Socket": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.788,
+        "label": 1
+      },
+      "SSRF_GCP_Metadata": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.5834,
+        "label": 1
+      },
+      "SSRF_Kubelet_Unauth": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9697,
+        "label": 1
+      },
+      "SSRF_Oracle_Cloud": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9797,
+        "label": 1
+      },
+      "SVG_Stored_XSS_Payload": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.5022,
+        "label": 1
+      },
+      "Shellcode_Linux_x86_Execve": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1382,
+        "label": 1
+      },
+      "Shellcode_NOP_Sled_Prologue": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1382,
+        "label": 1
+      },
+      "Shellcode_URL_Encoded_Ingress": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.9938,
+        "label": 1
+      },
+      "WebShell_C99_Variant": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.6749,
+        "label": 1
+      },
+      "WebShell_HTTP_Command_Dispatch": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.7482,
+        "label": 1
+      },
+      "WebShell_JSP_Execution": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.2148,
+        "label": 1
+      },
+      "WebShell_PHP_Assert_Eval": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.383,
+        "label": 1
+      },
+      "WebShell_PHP_One_Liner": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.1307,
+        "label": 1
+      },
+      "XXE_Billion_Laughs_DoS": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.3741,
+        "label": 1
+      },
+      "XXE_Blind_OOB_Exfil": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.8018,
+        "label": 1
+      },
+      "XXE_Expect_RCE": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.431,
+        "label": 1
+      },
+      "XXE_Local_File_Disclosure": {
+        "samples": 1,
+        "correct": 0,
+        "accuracy_percent": 0.0,
+        "mean_posterior_prob": 0.4967,
+        "label": 1
+      },
+      "XXE_PHP_Filter_Exfil": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.5374,
+        "label": 1
+      },
+      "XXE_Param_Entity_Exfil": {
+        "samples": 1,
+        "correct": 1,
+        "accuracy_percent": 100.0,
+        "mean_posterior_prob": 0.6028,
+        "label": 1
+      }
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.1,
+        "precision": 63.06,
+        "recall": 98.59,
+        "f1_score": 76.92,
+        "tp": 70,
+        "fp": 41,
+        "fn": 1,
+        "tn": 9
+      },
+      {
+        "threshold": 0.2,
+        "precision": 68.13,
+        "recall": 87.32,
+        "f1_score": 76.54,
+        "tp": 62,
+        "fp": 29,
+        "fn": 9,
+        "tn": 21
+      },
+      {
+        "threshold": 0.3,
+        "precision": 79.45,
+        "recall": 81.69,
+        "f1_score": 80.55,
+        "tp": 58,
+        "fp": 15,
+        "fn": 13,
+        "tn": 35
+      },
+      {
+        "threshold": 0.4,
+        "precision": 89.66,
+        "recall": 73.24,
+        "f1_score": 80.62,
+        "tp": 52,
+        "fp": 6,
+        "fn": 19,
+        "tn": 44
+      },
+      {
+        "threshold": 0.45,
+        "precision": 89.29,
+        "recall": 70.42,
+        "f1_score": 78.74,
+        "tp": 50,
+        "fp": 6,
+        "fn": 21,
+        "tn": 44
+      },
+      {
+        "threshold": 0.5,
+        "precision": 95.74,
+        "recall": 63.38,
+        "f1_score": 76.27,
+        "tp": 45,
+        "fp": 2,
+        "fn": 26,
+        "tn": 48
+      },
+      {
+        "threshold": 0.6,
+        "precision": 97.56,
+        "recall": 56.34,
+        "f1_score": 71.43,
+        "tp": 40,
+        "fp": 1,
+        "fn": 31,
+        "tn": 49
+      },
+      {
+        "threshold": 0.7,
+        "precision": 96.97,
+        "recall": 45.07,
+        "f1_score": 61.54,
+        "tp": 32,
+        "fp": 1,
+        "fn": 39,
+        "tn": 49
+      },
+      {
+        "threshold": 0.8,
+        "precision": 100.0,
+        "recall": 35.21,
+        "f1_score": 52.08,
+        "tp": 25,
+        "fp": 0,
+        "fn": 46,
+        "tn": 50
+      },
+      {
+        "threshold": 0.9,
+        "precision": 100.0,
+        "recall": 18.31,
+        "f1_score": 30.95,
+        "tp": 13,
+        "fp": 0,
+        "fn": 58,
+        "tn": 50
+      }
+    ],
+    "calibration_curve": [
+      {
+        "bin": 1,
+        "mean_predicted_prob": 0.1181,
+        "fraction_positives": 0.3
+      },
+      {
+        "bin": 2,
+        "mean_predicted_prob": 0.2937,
+        "fraction_positives": 0.303
+      },
+      {
+        "bin": 3,
+        "mean_predicted_prob": 0.4944,
+        "fraction_positives": 0.7059
+      },
+      {
+        "bin": 4,
+        "mean_predicted_prob": 0.6984,
+        "fraction_positives": 0.9412
+      },
+      {
+        "bin": 5,
+        "mean_predicted_prob": 0.9068,
+        "fraction_positives": 1.0
+      }
+    ]
+  }
+}

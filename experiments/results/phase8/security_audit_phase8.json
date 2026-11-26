@@ -1,0 +1,57 @@
+{
+  "timestamp_utc": "2026-11-25 07:30:00 UTC",
+  "phase": "Phase 8 Security Regression",
+  "total_checks": 12,
+  "passed_checks": 12,
+  "failed_checks": 0,
+  "checks": {
+    "01_jwt_revocation": {
+      "passed": true,
+      "detail": "Token revoked and verified in-memory/database revocation store"
+    },
+    "02_rbac_roles": {
+      "passed": true,
+      "detail": "RBAC claims encoded and verified accurately"
+    },
+    "03_websocket_auth": {
+      "passed": true,
+      "detail": "Revoked token is rejected by WebSocket gateway (get_optional_user returned None)"
+    },
+    "04_sqli_defense": {
+      "passed": true,
+      "detail": "Parameterized queries preserved table structure against SQL injection attempt"
+    },
+    "05_xss_utf8_sanitization": {
+      "passed": true,
+      "detail": "UTF-8 byte validator sanitized payload without surrogate crashes"
+    },
+    "06_provenance_demotion": {
+      "passed": true,
+      "detail": "Unverified external LIVE_SENSOR claim demoted to LIVE_HONEYPOT"
+    },
+    "07_canary_revocation_risk_reduction": {
+      "passed": true,
+      "detail": "Decommissioned token evaluated with reduced risk: 70 and note: High-fidelity decoy credential (aws_key) tested; indicates targeted credential exfiltration. [NOTE: Token was previously revoked/decommissioned]"
+    },
+    "08_sqlite_wal_mode": {
+      "passed": true,
+      "detail": "Database journal mode verified as wal"
+    },
+    "09_cors_configuration": {
+      "passed": true,
+      "detail": "CORSMiddleware configured with explicit trusted origins: ['http://localhost:8000', 'http://127.0.0.1:8000', 'http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:3000', 'http://127.0.0.1:3000']"
+    },
+    "10_dashboard_truthfulness": {
+      "passed": true,
+      "detail": "Live sensor service reports exact socket and listener telemetry (0 active)"
+    },
+    "11_phase8_concurrency_isolation": {
+      "passed": true,
+      "detail": "Session 1 (interactive_sandbox_reroute) and Session 2 (fake_vulnerability_injection) strictly isolated without strategy cross-contamination"
+    },
+    "12_benign_traffic_guard": {
+      "passed": true,
+      "detail": "Benign traffic assigned 'transparent_pass' guaranteeing zero injected latency"
+    }
+  }
+}

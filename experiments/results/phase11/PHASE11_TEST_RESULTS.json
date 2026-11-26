@@ -1,0 +1,70 @@
+{
+  "schema_version": "3.0.0",
+  "audited_at": "2026-11-25T18:36:20.831707+00:00",
+  "security_controls": [
+    {
+      "control": "Password Cryptography (PBKDF2-HMAC-SHA256)",
+      "category": "A07: Identification and Authentication Failures",
+      "iterations": 100000,
+      "salt_length_bytes": 16,
+      "tamper_resilient": true,
+      "status": "PASS"
+    },
+    {
+      "control": "JWT Token Signing & JTI Revocation List",
+      "category": "A01: Broken Access Control",
+      "algorithm": "HS256",
+      "token_revocation_enforced": true,
+      "status": "PASS"
+    },
+    {
+      "control": "Role-Based Access Control (RBAC) Tier Separation",
+      "category": "A01: Broken Access Control",
+      "roles_tested": [
+        "admin",
+        "analyst",
+        "viewer"
+      ],
+      "client_boolean_ignored": true,
+      "backend_role_enforced": true,
+      "status": "PASS"
+    },
+    {
+      "control": "SQL Parameterization & Query Concatenation Audit",
+      "category": "A03: Injection",
+      "files_scanned": 39,
+      "unparameterized_queries_found": 0,
+      "violations": [],
+      "status": "PASS"
+    },
+    {
+      "control": "CORS Origin Whitelist & Credentials Boundary",
+      "category": "A05: Security Misconfiguration",
+      "wildcard_with_credentials_rejected": true,
+      "allowed_origins": [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173"
+      ],
+      "status": "PASS"
+    },
+    {
+      "control": "WebSocket Connection Token Authentication",
+      "category": "A01: Broken Access Control",
+      "endpoint": "/ws/events",
+      "auth_enforced_at_handshake": true,
+      "unauthorized_close_code": 1008,
+      "status": "PASS"
+    }
+  ],
+  "regression_test_suite": {
+    "command": "python -m unittest discover -s 'backend/tests' -p 'test_*.py'",
+    "status": "PASSED",
+    "exit_code": 0,
+    "total_tests": 83,
+    "passed": 83,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "duration_seconds": 1.875
+  }
+}

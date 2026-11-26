@@ -1,0 +1,207 @@
+{
+  "timestamp_utc": "2026-11-25 10:54:58 UTC",
+  "phase": "Phase 9 Multi-Client Concurrency Stress & Thread-Safety",
+  "grounding_tag": "REAL_LOCAL_NETWORK_EXECUTION",
+  "concurrency_tiers_evaluated": [
+    {
+      "concurrency_level": 2,
+      "total_requests": 2,
+      "successful_requests": 2,
+      "failed_requests": 0,
+      "error_rate_pct": 0.0,
+      "batch_duration_ms": 1089.74,
+      "throughput_req_per_sec": 1.84,
+      "latency_ms": {
+        "min": 1068.76,
+        "mean": 1078.28,
+        "median": 1078.28,
+        "p95": 1087.79,
+        "p99": 1087.79,
+        "max": 1087.79
+      },
+      "race_conditions_detected": 0
+    },
+    {
+      "concurrency_level": 7,
+      "total_requests": 7,
+      "successful_requests": 7,
+      "failed_requests": 0,
+      "error_rate_pct": 0.0,
+      "batch_duration_ms": 1250.0,
+      "throughput_req_per_sec": 5.6,
+      "latency_ms": {
+        "min": 155.43,
+        "mean": 862.01,
+        "median": 1072.44,
+        "p95": 1247.52,
+        "p99": 1247.52,
+        "max": 1247.52
+      },
+      "race_conditions_detected": 0
+    },
+    {
+      "concurrency_level": 25,
+      "total_requests": 25,
+      "successful_requests": 25,
+      "failed_requests": 0,
+      "error_rate_pct": 0.0,
+      "batch_duration_ms": 1790.84,
+      "throughput_req_per_sec": 13.96,
+      "latency_ms": {
+        "min": 286.77,
+        "mean": 1122.22,
+        "median": 1282.6,
+        "p95": 1756.86,
+        "p99": 1781.97,
+        "max": 1781.97
+      },
+      "race_conditions_detected": 0
+    },
+    {
+      "concurrency_level": 50,
+      "total_requests": 50,
+      "successful_requests": 50,
+      "failed_requests": 0,
+      "error_rate_pct": 0.0,
+      "batch_duration_ms": 3360.65,
+      "throughput_req_per_sec": 14.88,
+      "latency_ms": {
+        "min": 474.95,
+        "mean": 1669.16,
+        "median": 1577.91,
+        "p95": 2774.01,
+        "p99": 3348.31,
+        "max": 3348.31
+      },
+      "race_conditions_detected": 0
+    }
+  ],
+  "shared_nat_ip_test": {
+    "shared_nat_ip": "192.168.1.100",
+    "total_concurrent_sessions": 10,
+    "isolation_verified": true,
+    "sessions": [
+      {
+        "client_idx": 0,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-00",
+        "is_exploit": true,
+        "assigned_strategy": "fake_vulnerability_injection",
+        "expected_strategy": "fake_vulnerability_injection",
+        "strategy_isolated": true,
+        "threat_score": 90,
+        "evaluation_time_ms": 25.805
+      },
+      {
+        "client_idx": 1,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-01",
+        "is_exploit": false,
+        "assigned_strategy": "transparent_pass",
+        "expected_strategy": "transparent_pass",
+        "strategy_isolated": true,
+        "threat_score": 15,
+        "evaluation_time_ms": 19.788
+      },
+      {
+        "client_idx": 2,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-02",
+        "is_exploit": true,
+        "assigned_strategy": "fake_vulnerability_injection",
+        "expected_strategy": "fake_vulnerability_injection",
+        "strategy_isolated": true,
+        "threat_score": 90,
+        "evaluation_time_ms": 72.373
+      },
+      {
+        "client_idx": 3,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-03",
+        "is_exploit": false,
+        "assigned_strategy": "transparent_pass",
+        "expected_strategy": "transparent_pass",
+        "strategy_isolated": true,
+        "threat_score": 15,
+        "evaluation_time_ms": 138.475
+      },
+      {
+        "client_idx": 4,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-04",
+        "is_exploit": true,
+        "assigned_strategy": "fake_vulnerability_injection",
+        "expected_strategy": "fake_vulnerability_injection",
+        "strategy_isolated": true,
+        "threat_score": 90,
+        "evaluation_time_ms": 265.165
+      },
+      {
+        "client_idx": 5,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-05",
+        "is_exploit": false,
+        "assigned_strategy": "transparent_pass",
+        "expected_strategy": "transparent_pass",
+        "strategy_isolated": true,
+        "threat_score": 15,
+        "evaluation_time_ms": 54.946
+      },
+      {
+        "client_idx": 6,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-06",
+        "is_exploit": true,
+        "assigned_strategy": "fake_vulnerability_injection",
+        "expected_strategy": "fake_vulnerability_injection",
+        "strategy_isolated": true,
+        "threat_score": 90,
+        "evaluation_time_ms": 205.525
+      },
+      {
+        "client_idx": 7,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-07",
+        "is_exploit": false,
+        "assigned_strategy": "transparent_pass",
+        "expected_strategy": "transparent_pass",
+        "strategy_isolated": true,
+        "threat_score": 15,
+        "evaluation_time_ms": 172.326
+      },
+      {
+        "client_idx": 8,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-08",
+        "is_exploit": true,
+        "assigned_strategy": "fake_vulnerability_injection",
+        "expected_strategy": "fake_vulnerability_injection",
+        "strategy_isolated": true,
+        "threat_score": 90,
+        "evaluation_time_ms": 105.532
+      },
+      {
+        "client_idx": 9,
+        "shared_nat_ip": "192.168.1.100",
+        "session_id": "SES-NAT-1921681100-09",
+        "is_exploit": false,
+        "assigned_strategy": "transparent_pass",
+        "expected_strategy": "transparent_pass",
+        "strategy_isolated": true,
+        "threat_score": 15,
+        "evaluation_time_ms": 41.144
+      }
+    ],
+    "aggregated_ip_profile": {
+      "ip": "192.168.1.100",
+      "total_sessions": 10,
+      "threat_score": 90,
+      "risk_profile": "CRITICAL"
+    }
+  },
+  "summary": {
+    "all_tiers_passed": true,
+    "zero_race_conditions": true,
+    "nat_isolation_verified": true
+  }
+}

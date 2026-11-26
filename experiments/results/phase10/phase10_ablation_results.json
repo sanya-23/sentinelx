@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.8.0",
+  "benchmark_date": "2026-11-25T16:47:49.722126+00:00",
+  "workload_profile": {
+    "total_sessions": 100,
+    "malicious": 80,
+    "benign": 20
+  },
+  "ablation_study": {
+    "Full EADL": {
+      "configuration": "Full EADL",
+      "detection_rate_pct": 100.0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 234,
+      "simulated_mean_dwell_time_sec": 44.8,
+      "mean_decision_latency_ms": 8.978
+    },
+    "EADL w/o ML": {
+      "configuration": "EADL w/o ML",
+      "detection_rate_pct": 92.5,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 194,
+      "simulated_mean_dwell_time_sec": 36.4,
+      "mean_decision_latency_ms": 0.011
+    },
+    "EADL w/o Behavioural Profiling": {
+      "configuration": "EADL w/o Behavioural Profiling",
+      "detection_rate_pct": 100.0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 154,
+      "simulated_mean_dwell_time_sec": 25.1,
+      "mean_decision_latency_ms": 10.253
+    },
+    "EADL w/o Session History": {
+      "configuration": "EADL w/o Session History",
+      "detection_rate_pct": 100.0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 160,
+      "simulated_mean_dwell_time_sec": 29.12,
+      "mean_decision_latency_ms": 16.958
+    },
+    "Rule-Only Baseline": {
+      "configuration": "Rule-Only Baseline",
+      "detection_rate_pct": 67.5,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 94,
+      "simulated_mean_dwell_time_sec": 14.2,
+      "mean_decision_latency_ms": 0.006
+    },
+    "Static Baseline": {
+      "configuration": "Static Baseline",
+      "detection_rate_pct": 0.0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 0,
+      "simulated_mean_dwell_time_sec": 0.0,
+      "mean_decision_latency_ms": 0.0
+    }
+  }
+}

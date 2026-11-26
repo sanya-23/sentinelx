@@ -1,0 +1,221 @@
+{
+  "experiment": "PHASE 7 EADL ADVERSARIAL REPRODUCTION & BENCHMARK",
+  "num_trials": 30,
+  "total_observations": 180,
+  "conditions_evaluated": [
+    "STATIC_HONEYPOT",
+    "FIXED_TARPIT",
+    "RULE_BASED_HONEYPOT",
+    "FULL_EADL",
+    "EADL_NO_ML",
+    "EADL_NO_BEHAVIOR"
+  ],
+  "summary_statistics": {
+    "STATIC_HONEYPOT": {
+      "dwell_time_seconds": {
+        "mean": 88.99,
+        "std": 7.28,
+        "ci95_lower": 86.39,
+        "ci95_upper": 91.6,
+        "min": 72.69,
+        "max": 101.91
+      },
+      "payload_yield": {
+        "mean": 8.07,
+        "std": 1.91,
+        "min": 5,
+        "max": 12
+      },
+      "compute_latency_us": {
+        "mean": 0.48,
+        "std": 0.19,
+        "p50": 0.43,
+        "p95": 0.81,
+        "p99": 0.93
+      },
+      "benign_injected_delay_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "strategy_adaptations_mean": 0.0
+    },
+    "FIXED_TARPIT": {
+      "dwell_time_seconds": {
+        "mean": 728.49,
+        "std": 31.55,
+        "ci95_lower": 717.2,
+        "ci95_upper": 739.78,
+        "min": 657.34,
+        "max": 778.28
+      },
+      "payload_yield": {
+        "mean": 17.73,
+        "std": 1.2,
+        "min": 15,
+        "max": 19
+      },
+      "compute_latency_us": {
+        "mean": 0.79,
+        "std": 1.7,
+        "p50": 0.48,
+        "p95": 0.83,
+        "p99": 7.17
+      },
+      "benign_injected_delay_ms": {
+        "mean": 3000.0,
+        "std": 0.0
+      },
+      "strategy_adaptations_mean": 0.0
+    },
+    "RULE_BASED_HONEYPOT": {
+      "dwell_time_seconds": {
+        "mean": 466.92,
+        "std": 39.58,
+        "ci95_lower": 452.75,
+        "ci95_upper": 481.08,
+        "min": 369.82,
+        "max": 529.43
+      },
+      "payload_yield": {
+        "mean": 16.33,
+        "std": 1.03,
+        "min": 15,
+        "max": 19
+      },
+      "compute_latency_us": {
+        "mean": 11484.15,
+        "std": 2217.8,
+        "p50": 11402.52,
+        "p95": 15530.9,
+        "p99": 16434.63
+      },
+      "benign_injected_delay_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "strategy_adaptations_mean": 0.0
+    },
+    "FULL_EADL": {
+      "dwell_time_seconds": {
+        "mean": 883.28,
+        "std": 53.81,
+        "ci95_lower": 864.02,
+        "ci95_upper": 902.53,
+        "min": 760.06,
+        "max": 991.49
+      },
+      "payload_yield": {
+        "mean": 19.57,
+        "std": 0.57,
+        "min": 18,
+        "max": 20
+      },
+      "compute_latency_us": {
+        "mean": 11019.26,
+        "std": 2176.84,
+        "p50": 10764.86,
+        "p95": 15166.8,
+        "p99": 16312.13
+      },
+      "benign_injected_delay_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "strategy_adaptations_mean": 11.0
+    },
+    "EADL_NO_ML": {
+      "dwell_time_seconds": {
+        "mean": 821.17,
+        "std": 38.25,
+        "ci95_lower": 807.48,
+        "ci95_upper": 834.86,
+        "min": 717.64,
+        "max": 879.61
+      },
+      "payload_yield": {
+        "mean": 18.93,
+        "std": 0.83,
+        "min": 17,
+        "max": 20
+      },
+      "compute_latency_us": {
+        "mean": 3.6,
+        "std": 1.48,
+        "p50": 3.05,
+        "p95": 5.9,
+        "p99": 6.41
+      },
+      "benign_injected_delay_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "strategy_adaptations_mean": 5.0
+    },
+    "EADL_NO_BEHAVIOR": {
+      "dwell_time_seconds": {
+        "mean": 742.18,
+        "std": 42.51,
+        "ci95_lower": 726.96,
+        "ci95_upper": 757.39,
+        "min": 653.41,
+        "max": 801.7
+      },
+      "payload_yield": {
+        "mean": 17.83,
+        "std": 0.95,
+        "min": 16,
+        "max": 19
+      },
+      "compute_latency_us": {
+        "mean": 11024.03,
+        "std": 2056.59,
+        "p50": 10811.52,
+        "p95": 14286.79,
+        "p99": 14803.67
+      },
+      "benign_injected_delay_ms": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "strategy_adaptations_mean": 12.0
+    }
+  },
+  "pairwise_comparisons": {
+    "FULL_EADL_vs_STATIC_HONEYPOT": {
+      "mean_difference_sec": 794.28,
+      "cohens_d": 20.686,
+      "paired_t_statistic": 88.656,
+      "statistically_significant_p001": true
+    },
+    "FULL_EADL_vs_FIXED_TARPIT": {
+      "mean_difference_sec": 154.79,
+      "cohens_d": 3.509,
+      "paired_t_statistic": 18.287,
+      "statistically_significant_p001": true
+    },
+    "FULL_EADL_vs_RULE_BASED_HONEYPOT": {
+      "mean_difference_sec": 416.36,
+      "cohens_d": 8.815,
+      "paired_t_statistic": 58.675,
+      "statistically_significant_p001": true
+    },
+    "FULL_EADL_vs_EADL_NO_ML": {
+      "mean_difference_sec": 62.11,
+      "cohens_d": 1.33,
+      "paired_t_statistic": 7.746,
+      "statistically_significant_p001": true
+    },
+    "FULL_EADL_vs_EADL_NO_BEHAVIOR": {
+      "mean_difference_sec": 141.1,
+      "cohens_d": 2.91,
+      "paired_t_statistic": 17.691,
+      "statistically_significant_p001": true
+    }
+  },
+  "anova_dwell_time": {
+    "df_between": 5,
+    "df_within": 174,
+    "f_statistic": 1811.58,
+    "statistically_significant_p001": true
+  }
+}

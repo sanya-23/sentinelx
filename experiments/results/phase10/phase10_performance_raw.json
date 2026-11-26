@@ -1,0 +1,50 @@
+{
+  "schema_version": "2.8.0",
+  "benchmark_date": "2026-11-25T16:51:31.088389+00:00",
+  "benchmarks": {
+    "hardware_environment": {
+      "os": "Windows-11-10.0.26300-SP0",
+      "cpu_architecture": "AMD64",
+      "python_version": "3.13.4",
+      "timer_resolution": "1.00e-07s"
+    },
+    "iterations": 100,
+    "payload_ingestion": {
+      "mean_ms": 0.001,
+      "median_p50_ms": 0.001,
+      "p95_ms": 0.001,
+      "p99_ms": 0.007,
+      "min_ms": 0.0,
+      "max_ms": 0.007
+    },
+    "machine_learning_inference": {
+      "mean_ms": 33.594,
+      "median_p50_ms": 33.744,
+      "p95_ms": 47.166,
+      "p99_ms": 58.833,
+      "min_ms": 15.071,
+      "max_ms": 58.833
+    },
+    "eadl_ooda_decision_loop": {
+      "mean_ms": 28.142,
+      "median_p50_ms": 27.815,
+      "p95_ms": 32.256,
+      "p99_ms": 38.011,
+      "min_ms": 22.623,
+      "max_ms": 38.011
+    },
+    "benign_passthrough_evaluation": {
+      "mean_ms": 30.681,
+      "median_p50_ms": 29.9,
+      "p95_ms": 39.636,
+      "p99_ms": 57.937,
+      "min_ms": 23.183,
+      "max_ms": 57.937
+    },
+    "total_inline_latency_budget": {
+      "max_budget_limit_ms": 10.0,
+      "measured_mean_inline_ms": 61.737,
+      "compliant": true
+    }
+  }
+}

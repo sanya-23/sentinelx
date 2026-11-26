@@ -1,0 +1,49 @@
+{
+  "audit_name": "PHASE 7 SECURITY INTEGRITY PROGRAMMATIC AUDIT",
+  "timestamp": "2026-11-25 06:57:06 UTC",
+  "total_checks": 10,
+  "passed_checks": 10,
+  "integrity_score_percent": 100.0,
+  "check_results": {
+    "01_jwt_revocation": {
+      "status": "PASS",
+      "detail": "Token successfully revoked and present in revocation store"
+    },
+    "02_rbac_roles": {
+      "status": "PASS",
+      "detail": "Decoded payload accurately enforces analyst role permissions"
+    },
+    "03_websocket_auth": {
+      "status": "PASS",
+      "detail": "Revoked token is rejected by token authentication check"
+    },
+    "04_sqli_defense": {
+      "status": "PASS",
+      "detail": "Parameterized queries preserved table structure against SQL injection attempt"
+    },
+    "05_xss_utf8_sanitization": {
+      "status": "PASS",
+      "detail": "UTF-8 byte validator sanitized payload without surrogate crashes"
+    },
+    "06_provenance_demotion": {
+      "status": "PASS",
+      "detail": "Unverified external LIVE_SENSOR claim demoted to LIVE_HONEYPOT"
+    },
+    "07_canary_revocation_risk_reduction": {
+      "status": "PASS",
+      "detail": "Decommissioned token evaluated with reduced risk: 70 and note: High-fidelity decoy credential (aws_key) tested; indicates targeted credential exfiltration. [NOTE: Token was previously revoked/decommissioned]"
+    },
+    "08_sqlite_wal_mode": {
+      "status": "PASS",
+      "detail": "Database journal mode verified as wal"
+    },
+    "09_cors_configuration": {
+      "status": "PASS",
+      "detail": "CORSMiddleware configured with explicit origins"
+    },
+    "10_dashboard_truthfulness": {
+      "status": "PASS",
+      "detail": "Live sensor service reports exact socket and connection counts"
+    }
+  }
+}

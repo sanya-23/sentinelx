@@ -1,0 +1,59 @@
+{
+  "project": "SENTINELX Autonomous Cyber Deception & Threat Intelligence",
+  "version": "2.6.0",
+  "validation_phase": "Phase 5 External Independent Validation",
+  "environment": {
+    "timestamp_utc": "2026-11-21 09:05:04 UTC",
+    "os_platform": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+    "git_commit": "UNKNOWN_OR_NOT_GIT_REPO",
+    "random_seeds_used": {
+      "grouped_cv": 42,
+      "train_test_split": 42,
+      "random_forest_estimator": 42,
+      "monte_carlo_eadl_base": 1000
+    }
+  },
+  "reproducible_artifacts": {
+    "dataset_manifest_core": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\experiments\\data\\dataset_manifest_core.json",
+      "sha256": "d227d5104d6923b1846414b3ef9a26eddb1e9342d7143c3b6bf09824fc77476a",
+      "size_bytes": 50719
+    },
+    "dataset_manifest_ood": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\experiments\\data\\dataset_manifest_ood.json",
+      "sha256": "2d2f4fd406cb36e180a882e1a197f24f47e10f509370f3764d8fb9916d30289c",
+      "size_bytes": 67305
+    },
+    "dataset_manifest_combined_csv": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\experiments\\data\\dataset_manifest_combined.csv",
+      "sha256": "6e220571b7a2b07b3333132b4f6323c9e4c275c47d32d2e9c0b21a61d3efd4c4",
+      "size_bytes": 61662
+    },
+    "rf_threat_detector_joblib": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\backend\\app\\models\\rf_threat_detector.joblib",
+      "sha256": "115b2eabfb4168c28960da9288c93a25e9e2065837c666c6d8a13c38f3ed6b8b",
+      "size_bytes": 93659
+    },
+    "model_metadata_json": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\backend\\app\\models\\model_metadata.json",
+      "sha256": "5e71dc6df6ca577efcd4a54d40a1d0eb1cd672201f5afdf19ee2ecff4bd4e986",
+      "size_bytes": 1412
+    },
+    "grouped_cv_benchmark_json": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\experiments\\results\\grouped_cv_benchmark.json",
+      "sha256": "15f89a20a1b3ae4b8bf11820776b05f5d105602880d44222d1ce70d8388e3eda",
+      "size_bytes": 26965
+    },
+    "eadl_comparative_benchmark_json": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\experiments\\results\\eadl_comparative_benchmark.json",
+      "sha256": "db41f888a64bf0cad9dd627b3bd6a26959435f35ccf09c55f49d59e69e3aa69f",
+      "size_bytes": 5188
+    },
+    "eadl_comparative_benchmark_csv": {
+      "path": "C:\\Users\\Debjit\\Desktop\\sanya project\\experiments\\results\\eadl_comparative_benchmark.csv",
+      "sha256": "766b02729c3b93fd7e878f84466ee7f434b2b11683fee9554c96078f4741f29c",
+      "size_bytes": 665
+    }
+  }
+}

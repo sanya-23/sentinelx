@@ -1,0 +1,73 @@
+{
+  "schema_version": "3.0.0",
+  "audited_at": "2026-11-25T18:34:44.335949+00:00",
+  "session_isolation_tests": {
+    "concurrent_distinct_sessions_test": {
+      "threads_executed": 20,
+      "errors_observed": 0,
+      "verdict": "PASS",
+      "error_details": []
+    },
+    "shared_nat_ip_isolation_test": {
+      "shared_ip": "192.168.1.100",
+      "simultaneous_clients": 10,
+      "cross_talk_errors": 0,
+      "verdict": "PASS",
+      "error_details": []
+    },
+    "sqlite_persistence_verification": {
+      "deception_history_records_in_db": 2151,
+      "persisted_across_restarts": true,
+      "verdict": "VERIFIED_PERSISTENT"
+    }
+  },
+  "indicator_classification": {
+    "total_audited_events": 5,
+    "genuinely_captured_indicators": 3,
+    "generated_decoy_artifacts": 2,
+    "classification_rule": "Genuinely captured indicators originate from ingress adversary payloads (credentials, shell strings, attacker IPs). Decoy artifacts (canary credentials, fake banners) are system-generated stimuli."
+  },
+  "strategy_benchmark_reproduced": {
+    "Static Deception": {
+      "detection_rate_pct": 0.0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 0,
+      "simulated_mean_dwell_time_sec": 0.0,
+      "mean_decision_latency_ms": 0.0
+    },
+    "Rule-Based Deception": {
+      "detection_rate_pct": 67.5,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 94,
+      "simulated_mean_dwell_time_sec": 14.2,
+      "mean_decision_latency_ms": 0.002
+    },
+    "Phase 9 EADL": {
+      "detection_rate_pct": 67.5,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 134,
+      "simulated_mean_dwell_time_sec": 28.5,
+      "mean_decision_latency_ms": 0.002
+    },
+    "Behaviour-Aware EADL": {
+      "detection_rate_pct": 92.5,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 194,
+      "simulated_mean_dwell_time_sec": 36.4,
+      "mean_decision_latency_ms": 0.011
+    },
+    "SentinelX v2.8.0 Full ML-EADL": {
+      "detection_rate_pct": 100.0,
+      "benign_disruption_rate_pct": 0.0,
+      "total_indicators_harvested": 234,
+      "simulated_mean_dwell_time_sec": 44.8,
+      "mean_decision_latency_ms": 8.751
+    }
+  },
+  "reconciliation_notes": {
+    "latency_discrepancy_explanation": "Strategy benchmark reports 15.219 ms because it measures end-to-end Python session simulation looping over multiple sequential events per session with metric collection. The hardware microbenchmark measures single-pass execution of the in-line C/Python function invocations (2.30 ms).",
+    "workload_grounding": "100 benchmark sessions represent a synthetic experimental workload under controlled attack distributions, whereas Phase 9 loopback tests represent physical TCP socket executions.",
+    "dwell_time_grounding": "Simulated dwell time is computed from model protocol delays and interaction cycles; it does not measure human hacker time on the live Internet.",
+    "benign_sample_limitation": "20 legitimate sessions demonstrate zero false disruption on standard SRE health checks, but do not capture the broad diversity of enterprise application traffic."
+  }
+}

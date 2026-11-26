@@ -1,0 +1,117 @@
+{
+  "phase": "11",
+  "checkpoint_commit": "b60352031578590881ef7b49c43c59cc0232567b",
+  "final_version": "v3.0.0-SENTINELX-FINAL",
+  "timestamp_iso": "2026-11-26T00:15:00Z",
+  "total_artifacts": 27,
+  "artifacts": {
+    "PHASE11_ADAPTATION_EVIDENCE.md": {
+      "sha256": "abe3a04a899dd4c59d6e8c02b7c61c232555e5d47ea3c7c5f243ab400b351c5d",
+      "size_bytes": 3230
+    },
+    "PHASE11_DATASET_PROVENANCE_AUDIT.md": {
+      "sha256": "5be20bd0dc3770128a5c5c20659d4f36719b62d87cabd51e8e14a773bb177fda",
+      "size_bytes": 2437
+    },
+    "PHASE11_DEMO_EVIDENCE_INDEX.md": {
+      "sha256": "e01ca74df35a1edbb993287f397d6e929bf3be877d2cacc3063d3a85805d9a8d",
+      "size_bytes": 1663
+    },
+    "PHASE11_DEMO_RUNBOOK.md": {
+      "sha256": "3319544512f37040e7ad82aae02fc9f08fa6e27b3a5a9132a072a22dd5b94dd2",
+      "size_bytes": 2808
+    },
+    "PHASE11_EADL_RUNTIME_AUDIT.md": {
+      "sha256": "d1a1283646062668ed224b99ec41309849367b287cea643931b64d30e698219e",
+      "size_bytes": 4691
+    },
+    "PHASE11_END_TO_END_VALIDATION.md": {
+      "sha256": "29b01e28709a95aceb0279b2df49b167516985265afae782403dece12f1cf62e",
+      "size_bytes": 4617
+    },
+    "PHASE11_HONEYPOT_DEPLOYMENT_AUDIT.md": {
+      "sha256": "9f8f26c9da21823c0303db7edc3cd2f56115f3858c593caedd67a93825e549ad",
+      "size_bytes": 4850
+    },
+    "PHASE11_MASTER_FINAL_REPORT.md": {
+      "sha256": "7f3c94ffd75f9f1a8c5b064583d566089f1d02516015962287c4e55ba206253e",
+      "size_bytes": 9888
+    },
+    "PHASE11_MASTER_RESULTS_LEDGER.csv": {
+      "sha256": "f907d4c22b14f2d4915430cc95bf1dccb2b5270948abd9dccd2930f44dc6413d",
+      "size_bytes": 5077
+    },
+    "PHASE11_ML_LIMITATIONS.md": {
+      "sha256": "0245a3fcbc33a375095e4349d209b79d857eec4bb7a51ef3e8a16351804b9d88",
+      "size_bytes": 2852
+    },
+    "PHASE11_ML_RAW_METRICS.json": {
+      "sha256": "871eeec5df0de4919a917bd5786592df13bb2daa7752f5c29a185bec73177755",
+      "size_bytes": 15679
+    },
+    "PHASE11_ML_REPRODUCTION_AUDIT.md": {
+      "sha256": "863d463b3308bb073613718c068a7a35ff39aa99bfa8c7fc3c91820b27de3748",
+      "size_bytes": 5778
+    },
+    "PHASE11_PUBLICATION_READINESS.md": {
+      "sha256": "036d279944c250fcad126b0a6c65419d54b939bbd8cee3008bdb4ebc97527481",
+      "size_bytes": 4901
+    },
+    "PHASE11_REGRESSION_TEST_REPORT.md": {
+      "sha256": "f6cbc8e3e1b85f4ecdb1de229817c95b46b18326690134212bfa257defd09e54",
+      "size_bytes": 2677
+    },
+    "PHASE11_REMEDIATION_ROADMAP.md": {
+      "sha256": "2acaea250a6964c5ca39d65bf6855b8eca89a999b37f13fe07ed282d6ff78cbc",
+      "size_bytes": 2729
+    },
+    "PHASE11_REPOSITORY_INTEGRITY_AUDIT.md": {
+      "sha256": "5f2ad68a58a37c736d0f9e6614092544c2148be180fab6ff14a434b5c9d377fb",
+      "size_bytes": 7849
+    },
+    "PHASE11_REPRODUCIBILITY_REPORT.md": {
+      "sha256": "9f4c67384f225fdf23fd0e665deda34a2ea2746eb3bb328985aff94a44888636",
+      "size_bytes": 2328
+    },
+    "PHASE11_SCIENTIFIC_CLAIMS_AUDIT.md": {
+      "sha256": "0c41f83728a9e3d9c6e68c8e20fbc2fc359335c6fa4aac4deb45b03c16a0317a",
+      "size_bytes": 5894
+    },
+    "PHASE11_SECURITY_AUDIT.md": {
+      "sha256": "1f39df8bc77b268f452a546c57709f7e38d7b96a9d9f6dd6b9439c915e067c57",
+      "size_bytes": 3173
+    },
+    "PHASE11_SECURITY_TEST_RESULTS.json": {
+      "sha256": "e9e5dcffe801eb96c637c532c4cae4beeb3dcca9c3594be76cf0cadca704577c",
+      "size_bytes": 2047
+    },
+    "PHASE11_SENTINELX_RESEARCH_PAPER.md": {
+      "sha256": "40a7b0d0964fb9cdb6dd59cdf6f85a226b962fcdf56b13ae2fcd9212b096c70b",
+      "size_bytes": 22555
+    },
+    "PHASE11_SESSION_ISOLATION_REPORT.md": {
+      "sha256": "9069fcaa67feb7da4cc1d2df060f5f0aeecbce49f9b867a4ea98aecf9da9784e",
+      "size_bytes": 2633
+    },
+    "PHASE11_STRATEGY_REPRODUCTION.json": {
+      "sha256": "c536b84785f2feb76da7aec24ba969fd81b41c8d3269e9b43e074de71583a11b",
+      "size_bytes": 3251
+    },
+    "PHASE11_TEST_RESULTS.json": {
+      "sha256": "e9e5dcffe801eb96c637c532c4cae4beeb3dcca9c3594be76cf0cadca704577c",
+      "size_bytes": 2047
+    },
+    "demo_run_log.json": {
+      "sha256": "16152ffb9b5a8d23f13ec40361258958ebc30cd7668ebbbab604a10410d19851",
+      "size_bytes": 3137
+    },
+    "phase11_honeynet_deployment_audit.json": {
+      "sha256": "e24004cc4f895565e09e325c0d50d3b4691fdbec97c0b76594e3e9064e64efe8",
+      "size_bytes": 967
+    },
+    "phase11_repo_audit.json": {
+      "sha256": "b2615f6198055ea119946839f5b0f0b1a1e634d28367fad843a11b7abbe74db8",
+      "size_bytes": 15534
+    }
+  }
+}

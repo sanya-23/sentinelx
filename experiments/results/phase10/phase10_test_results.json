@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.8.0",
+  "evaluated_at": "2026-11-25T16:53:36.702676+00:00",
+  "backend_tests": {
+    "suite_name": "SentinelX Backend Unit & Security Test Suite",
+    "command": "python -m unittest discover -s 'backend/tests' -p 'test_*.py'",
+    "exit_code": 0,
+    "status": "PASSED",
+    "total_tests": 83,
+    "passed": 83,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "duration_seconds": 2.983,
+    "raw_output_snippet": "...................................................................................\n----------------------------------------------------------------------\nRan 83 tests in 2.983s\n\nOK\n\n"
+  },
+  "frontend_build": {
+    "command": "npm run build",
+    "exit_code": 0,
+    "status": "BUILD_SUCCESS",
+    "duration_seconds": 7.54,
+    "output_snippet": ":  30.04 kB\ndist/assets/vendor-CYTYJfvH.js            224.54 kB \u2502 gzip:  71.22 kB\ndist/assets/charts-DTPP6D6F.js            434.16 kB \u2502 gzip: 123.26 kB\n\n\u001b[32m\u2713 built in 4.87s\u001b[39m\n\u001b[33m\u001b[33m[PLUGIN_TIMINGS] \u001b[0mJavaScript callbacks ran for 1.4s of this 4.8s build (28%).\nThe slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):\n  - plugin vite:css transform (25%, 1.2s, 1 call)\nAdditional callback time came from callbacks under 1s.\nSee https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.\n\u001b[39m\n"
+  },
+  "soc_components_audit": [
+    {
+      "component": "src/pages/LiveAttackMonitoring.tsx",
+      "role": "Live WebSocket Ingress & Decoy Monitoring",
+      "exists": false,
+      "size_bytes": 0,
+      "has_auth_handling": false,
+      "has_error_handling": false,
+      "has_websocket_or_realtime": false,
+      "has_mock_fallback": false,
+      "audit_verdict": "NEEDS_ATTENTION"
+    },
+    {
+      "component": "src/pages/AdaptiveDeceptionCentre.tsx",
+      "role": "EADL OODA Closed-Loop Strategy Controller",
+      "exists": false,
+      "size_bytes": 0,
+      "has_auth_handling": false,
+      "has_error_handling": false,
+      "has_websocket_or_realtime": false,
+      "has_mock_fallback": false,
+      "audit_verdict": "NEEDS_ATTENTION"
+    },
+    {
+      "component": "src/pages/AttackJourney.tsx",
+      "role": "Multi-Stage MITRE ATT&CK Journey Visualization",
+      "exists": false,
+      "size_bytes": 0,
+      "has_auth_handling": false,
+      "has_error_handling": false,
+      "has_websocket_or_realtime": false,
+      "has_mock_fallback": false,
+      "audit_verdict": "NEEDS_ATTENTION"
+    },
+    {
+      "component": "src/services/api.ts",
+      "role": "Unified API Client, JWT Auth & RBAC Interceptors",
+      "exists": true,
+      "size_bytes": 12609,
+      "has_auth_handling": true,
+      "has_error_handling": true,
+      "has_websocket_or_realtime": false,
+      "has_mock_fallback": true,
+      "audit_verdict": "VERIFIED_PRODUCTION_READY"
+    }
+  ]
+}

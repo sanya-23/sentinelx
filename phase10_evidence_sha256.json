@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.8.0",
+  "phase": "Phase 10 - Advanced AI/ML Threat Intelligence & Validation",
+  "certified_version": "v2.8.0-ENTERPRISE-PHASE10-VERIFIED",
+  "generated_at": "2026-11-25T22:25:00Z",
+  "total_artifacts": 27,
+  "artifacts": {
+    "ADVANCED_MODEL_COMPARISON.md": {
+      "sha256": "ecdf4499a16648016d95e630f3ebbedfde9d3a945f880caf241ef95f49278e93",
+      "size_bytes": 6062
+    },
+    "BEHAVIOURAL_PROFILING_VALIDATION.md": {
+      "sha256": "77eae82b8afe77ac5b7536188273aba5623ec2f67bb770c1785267e5588243e0",
+      "size_bytes": 9099
+    },
+    "DECEPTION_STRATEGY_COMPARISON.md": {
+      "sha256": "d4abda869d55adad319d368863338a0dd2b8b0a124997409333b117baecc4d2b",
+      "size_bytes": 4558
+    },
+    "EADL_INTELLIGENT_ADAPTATION_REPORT.md": {
+      "sha256": "6a01ae98eccaadcc433df5a61932116636d42b18d9e08317fff2b4e5ceceb735",
+      "size_bytes": 22688
+    },
+    "ML_ABLATION_STUDY.md": {
+      "sha256": "f36a56150774431ed16dc8be9c6bc327669c6e6ebfbaafd04f58e78ef7e4a51d",
+      "size_bytes": 4154
+    },
+    "ML_GENERALIZATION_AND_LEAKAGE_AUDIT.md": {
+      "sha256": "b4d010570449271c8a3405f204f9012fa1f5e83bb2b988d4e5d354dac2fff299",
+      "size_bytes": 7199
+    },
+    "ML_PIPELINE_ARCHITECTURE_AUDIT.md": {
+      "sha256": "f395a77139fcc3b151940e522aeea9924d7de800f2cff5a186495d775db1eeae",
+      "size_bytes": 5084
+    },
+    "MODEL_RELIABILITY_AND_DRIFT_REPORT.md": {
+      "sha256": "6355090b5cd78e8f051b873fb2de42167353645ca34fccafdc672faa8bbc3761",
+      "size_bytes": 2755
+    },
+    "phase10_ablation_results.json": {
+      "sha256": "776fb86147168fbe95c17568c00f47f37168806c3351f59856baff603319308a",
+      "size_bytes": 1948
+    },
+    "phase10_behaviour_profiles.json": {
+      "sha256": "a61434d22b0d8f97f2e5c9842b57a90e597f88e92145ce5c4ab3ea4426861c63",
+      "size_bytes": 14038
+    },
+    "phase10_drift_results.json": {
+      "sha256": "2b77ed8a62dc0df4dffbb0f6178803cee0da98ecef18829bfe9413be59dfdd41",
+      "size_bytes": 2438
+    },
+    "phase10_eadl_decisions.json": {
+      "sha256": "a8432a072d3e8f7d04b5a02fdf4159d4fa85e0aa4319383efca927e72edac756",
+      "size_bytes": 33678
+    },
+    "phase10_grouped_cv.json": {
+      "sha256": "32dbd5a764237675904466b7b4dc967c2a1f544050223aa1cf1986207e93649c",
+      "size_bytes": 19314
+    },
+    "PHASE10_MASTER_REPORT.md": {
+      "sha256": "7ac1c35a468f0a478fbd472e337d24616081836e9a6233a1d030172e28d37cc3",
+      "size_bytes": 11656
+    },
+    "phase10_model_comparison.json": {
+      "sha256": "cbd78f76aea64f08a32515c8050fc88e0562345e4295eb6b082447c8a38b811b",
+      "size_bytes": 4041
+    },
+    "phase10_nested_cv.json": {
+      "sha256": "7dc420f363a2f5e275dc9913dd10869f8e489b31820b8e74e5df2c6cd534398f",
+      "size_bytes": 2074
+    },
+    "PHASE10_PERFORMANCE_BENCHMARK.md": {
+      "sha256": "9c2555b592f659f64cb3ba77be6d284b14cfa798c894875af0e90b7b62f13b2b",
+      "size_bytes": 2414
+    },
+    "phase10_performance_raw.json": {
+      "sha256": "243fb7abf436e842b775b5b41a9e9a4187a7d6a210f272fdf994e3f31c1257c7",
+      "size_bytes": 1267
+    },
+    "PHASE10_PUBLICATION_READINESS.md": {
+      "sha256": "cff8129e474cab19101b67f95b02c2b9c20eb6a100d17b9075370bbf2ebd719c",
+      "size_bytes": 5808
+    },
+    "PHASE10_REMEDIATION_ROADMAP.md": {
+      "sha256": "a724b70e1efabaa63c895b7b0322ce4eaefeec4736bc5d7e754bfeab8c8a055b",
+      "size_bytes": 3868
+    },
+    "phase10_security_findings.json": {
+      "sha256": "09419397f1bd2535999ceab8da3910944925e61209d67aa36d7e014267082821",
+      "size_bytes": 1239
+    },
+    "PHASE10_SECURITY_REGRESSION_REPORT.md": {
+      "sha256": "a61ac78b7af51f6b3eb3f84546d216bc051915c97186eae3f454fa9095dd88a2",
+      "size_bytes": 3521
+    },
+    "phase10_strategy_benchmark.json": {
+      "sha256": "41578ecccbfa96c5122881bd37b1840732e95a7a332161231f16bc7151d217f4",
+      "size_bytes": 2394
+    },
+    "phase10_test_results.json": {
+      "sha256": "fec40010670d3034520156fab93bb7000c2d33d7cf27b9579e878fc0b14fb062",
+      "size_bytes": 3012
+    },
+    "PHASE10_TEST_RESULTS.md": {
+      "sha256": "f86b72a29bc02a44eca7d3a2f4dedad5978fada1705a082185d62a27a0a19564",
+      "size_bytes": 2076
+    },
+    "SOC_INTELLIGENCE_DASHBOARD_AUDIT.md": {
+      "sha256": "6fbb4e93821a3b10cdadd54d9b749b75230c5ecc6eea9624f2e27be5ff7b1720",
+      "size_bytes": 2616
+    },
+    "THREAT_INTELLIGENCE_CORRELATION_REPORT.md": {
+      "sha256": "62637b713c44f5642890482dd7ce34c23cbbb06f3b92fe67eea46eb1689f9828",
+      "size_bytes": 3308
+    }
+  }
+}
