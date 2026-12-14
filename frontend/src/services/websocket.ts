@@ -20,12 +20,19 @@ class WebSocketClient {
     }
   }
 
-  private getSocketUrl(): string {
-    const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-    const host = window.location.host || 'localhost:8000';
-    const token = typeof window !== 'undefined' ? localStorage.getItem('sentinelx_token') : null;
-    return token ? `${protocol}//${host}/ws/events?token=${encodeURIComponent(token)}` : `${protocol}//${host}/ws/events`;
-  }
+private getSocketUrl(): string {
+  const backendUrl = import.meta.env.VITE_API_URL;
+  const backend = backendUrl ? new URL(backendUrl) : window.location;
+
+  const protocol = backend.protocol === 'https:' ? 'wss:' : 'ws:';
+  const host = backend.host;
+
+  const token = localStorage.getItem('sentinelx_token');
+
+  return token
+    ? `${protocol}//${host}/ws/events?token=${encodeURIComponent(token)}`
+    : `${protocol}//${host}/ws/events`;
+}
 
   public connect(): void {
     if (this.socket && (this.socket.readyState === WebSocket.OPEN || this.socket.readyState === WebSocket.CONNECTING)) {
